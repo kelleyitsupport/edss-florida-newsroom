@@ -1,0 +1,41 @@
+---
+interface Props {
+  dates?: string;
+  hours?: string;
+  address?: string;
+  admission?: string;
+  parking?: string;
+  website?: string;
+}
+
+const fields = [
+  ['Dates', Astro.props.dates],
+  ['Hours', Astro.props.hours],
+  ['Street Address', Astro.props.address],
+  ['Admission', Astro.props.admission],
+  ['Parking', Astro.props.parking],
+  ['Official Website', Astro.props.website],
+].filter(([, value]) => Boolean(value && String(value).trim()));
+---
+
+{
+  fields.length > 0 && (
+    <aside class="if-you-go" aria-labelledby="if-you-go-heading">
+      <h2 id="if-you-go-heading">If You Go</h2>
+      <dl>
+        {fields.map(([label, value]) => (
+          <div>
+            <dt>{label}</dt>
+            <dd>
+              {label === 'Official Website' ? (
+                <a href={String(value)}>{value}</a>
+              ) : (
+                value
+              )}
+            </dd>
+          </div>
+        ))}
+      </dl>
+    </aside>
+  )
+}

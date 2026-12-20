@@ -1,0 +1,33 @@
+---
+import type { Article } from '../lib/articles';
+import { articlePath, formatShortDate, locationLine } from '../lib/articles';
+
+interface Props {
+  article: Article;
+}
+
+const { article } = Astro.props;
+const href = articlePath(article);
+const place = locationLine(article);
+---
+
+<article class="story-card">
+  <a class="card__media" href={href} tabindex="-1" aria-hidden="true">
+    {
+      article.data.featured_image ? (
+        <img src={article.data.featured_image} alt="" />
+      ) : (
+        <div class="card__placeholder">{article.data.category}</div>
+      )
+    }
+  </a>
+  <div class="story-card__body">
+    <p class="eyebrow">{article.data.category}</p>
+    <h3><a href={href}>{article.data.title}</a></h3>
+    <p>{article.data.subhead}</p>
+    <p class="meta-row">
+      <span>{formatShortDate(article.data.published_date)}</span>
+      {place && <span>{place}</span>}
+    </p>
+  </div>
+</article>

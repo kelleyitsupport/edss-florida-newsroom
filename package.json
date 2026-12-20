@@ -1,0 +1,29 @@
+{
+  "name": "edss-florida-newsroom",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EDSS Florida digital newsroom for news.edssflorida.org",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro check && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@fontsource-variable/newsreader": "^5.2.8",
+    "@fontsource-variable/source-sans-3": "^5.2.8",
+    "@fontsource-variable/source-serif-4": "^5.2.8",
+    "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^5.9.3"
+  }
+}

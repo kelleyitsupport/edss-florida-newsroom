@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+import { CATEGORIES } from '../lib/categories';
+import { SITE } from '../lib/site';
+import {
+  articlePath,
+  formatEditorialDate,
+  getPublishedArticles,
+} from '../lib/articles';
+
+const articles = await getPublishedArticles();
+const lead = articles[0];
+const weekendStories = articles.filter(
+  (article) => article.data.category === 'Around Florida This Weekend',
+);
+const latest = articles.slice(lead ? 1 : 0);
+---
+
+<BaseLayout title={SITE.name} description={SITE.description}>
+  {
+    articles.length === 0 ? (
+      <section class="launch-note">
+        <p class="eyebrow">Newsroom launch</p>
+        <h1 class="page-title">A Florida desk, opening with care</h1>
+        <p class="deck">
+          EDSS Florida is preparing reported coverage of farmers markets, local makers, and
+          community weekends. Stories will appear here after dates, places, and official details
+          are verified.
+        </p>
+        <p>
+          Until the first dispatches are published, this masthead is the welcome: community first,
+          relationships second, content third. No market dates, prices, vendor lineups, or quotes
+          will be invented to fill the page.
+        </p>
+        <p>
+          Read the <a href="/about/">mission and verification standards</a>, or
+          <a href="/submit/">send a community tip</a>.
+        </p>
+      </section>
+    ) : (
+      <>
+        {lead && (
+          <section class="hero">
+            <div>
+              <p class="eyebrow">Featured · {lead.data.category}</p>
+              <h1 class="hero__title">
+                <a href={articlePath(lead)}>{lead.data.title}</a>
+              </h1>
+              <p class="hero__deck">{lead.data.subhead}</p>
+              <p class="meta-row">
+                <span>{lead.data.author}</span>
+                <span>{formatEditorialDate(lead.data.published_date)}</span>
+                <span class="verified-badge">
+                  Last verified {formatEditorialDate(lead.data.last_verified)}
+                </span>
+              </p>
+            </div>
+            <a class="hero__media" href={articlePath(lead)}>
+              {lead.data.featured_image ? (
+                <img src={lead.data.featured_image} alt="" />
+              ) : (
+                <div class="hero__placeholder">EDSS Florida</div>
+              )}
+            </a>
+          </section>
+        )}
+
+        <section class="weekend-strip">
+          <p class="rule-label">Around Florida This Weekend</p>
+          {weekendStories.length > 0 ? (
+            <div class="weekend-strip__list">
+              {weekendStories.map((article) => (
+                <article class="weekend-card">
+                  <p class="eyebrow">{article.data.city || 'Florida'}</p>
+                  <h3>
+                    <a href={articlePath(article)}>{article.data.title}</a>
+                  </h3>
+                  <p>{article.data.subhead}</p>
+                </article>
+              ))}
+            </div>
+          ) : (
+            <div class="empty-panel">
+              <h2>Weekend listings will wait for confirmed facts</h2>
+              <p>
+                This strip is reserved for verified markets and community events. Dates, hours,
+                addresses, and admission notes will appear only after they are checked against
+                official sources.
+              </p>
+            </div>
+          )}
+        </section>
+
+        <section class="section">
+          <p class="rule-label">Latest stories</p>
+          {latest.length > 0 ? (
+            <div class="story-grid">
+              {latest.map((article) => (
+                <ArticleCard article={article} />
+              ))}
+            </div>
+          ) : (
+            <div class="empty-panel">
+              <h2>More reported stories will follow</h2>
+              <p>
+                The featured welcome note is the first published item. Additional market, maker, and
+                weekend stories will join this grid after verification.
+              </p>
+            </div>
+          )}
+        </section>
+      </>
+    )
+  }
+
+  <section class="section">
+    <p class="rule-label">The seven desks</p>
+    <div class="category-grid">
+      {
+        CATEGORIES.map((category) => (
+          <article class="story-card">
+            <div class="story-card__body">
+              <p class="eyebrow">{category.short}</p>
+              <h3>
+                <a href={`/category/${category.slug}/`}>{category.name}</a>
+              </h3>
+              <p>{category.description}</p>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

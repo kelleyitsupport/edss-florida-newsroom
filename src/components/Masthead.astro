@@ -1,0 +1,24 @@
+---
+import { SITE } from '../lib/site';
+
+const today = new Date().toLocaleDateString('en-US', {
+  weekday: 'long',
+  month: 'long',
+  day: 'numeric',
+  year: 'numeric',
+});
+---
+
+<header class="site-header">
+  <div class="wrap masthead">
+    <p class="masthead__kicker">Florida digital newsroom</p>
+    <p class="masthead__title">
+      <a href="/">{SITE.name}</a>
+    </p>
+    <p class="masthead__tagline">{SITE.tagline}</p>
+    <div class="masthead__meta">
+      <span>{SITE.domain}</span>
+      <span>{today}</span>
+    </div>
+  </div>
+</header>

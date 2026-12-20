@@ -1,0 +1,106 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import IfYouGo from '../../components/IfYouGo.astro';
+import { SITE } from '../../lib/site';
+import { categoryPath } from '../../lib/categories';
+import {
+  articleCategory,
+  formatEditorialDate,
+  getPublishedArticles,
+  hasIfYouGo,
+  locationLine,
+  normalizeSources,
+} from '../../lib/articles';
+
+export async function getStaticPaths() {
+  const articles = await getPublishedArticles();
+  return articles.map((article) => ({
+    params: { slug: article.id },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content } = await render(article);
+const category = articleCategory(article);
+const place = locationLine(article);
+const sources = normalizeSources(article);
+const officialUrl = article.data.official_url.trim();
+---
+
+<BaseLayout
+  title={article.data.title}
+  description={article.data.subhead}
+  type="article"
+  image={article.data.featured_image}
+  publishedDate={article.data.published_date}
+  modifiedDate={article.data.last_verified}
+  currentCategory={category?.slug}
+>
+  <article class="article-shell">
+    <header class="article-header">
+      <p class="eyebrow">
+        <a href={categoryPath(article.data.category)}>{article.data.category}</a>
+      </p>
+      <h1 class="article-title">{article.data.title}</h1>
+      <p class="article-deck">{article.data.subhead}</p>
+      <p class="meta-row">
+        <span>{article.data.author || SITE.defaultAuthor}</span>
+        <span>{formatEditorialDate(article.data.published_date)}</span>
+        {place && <span>{place}</span>}
+        <span class="verified-badge">
+          Last verified {formatEditorialDate(article.data.last_verified)}
+        </span>
+      </p>
+    </header>
+
+    {
+      article.data.featured_image && (
+        <figure class="article-figure">
+          <img src={article.data.featured_image} alt="" />
+        </figure>
+      )
+    }
+
+    <div class="article-body">
+      <Content />
+    </div>
+
+    {
+      hasIfYouGo(article) && article.data.if_you_go && (
+        <IfYouGo {...article.data.if_you_go} />
+      )
+    }
+
+    <section class="source-block">
+      <h2>Sources</h2>
+      {
+        officialUrl || sources.length > 0 ? (
+          <ul>
+            {officialUrl && (
+              <li>
+                Official source: <a href={officialUrl}>{officialUrl}</a>
+              </li>
+            )}
+            {sources.map((source) => (
+              <li>
+                <a href={source.url}>{source.label}</a>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <p>This newsroom note is based on EDSS Florida editorial standards. No outside event listing is cited.</p>
+        )
+      }
+    </section>
+
+    <aside class="discovery-block">
+      <h2>Keep exploring Florida</h2>
+      <p>
+        EDSS Florida helps residents and visitors find markets, makers, and local stops worth a
+        closer look. Continue at <a href={SITE.parentUrl}>{SITE.parentUrl.replace('https://', '')}</a>.
+      </p>
+    </aside>
+  </article>
+</BaseLayout>
