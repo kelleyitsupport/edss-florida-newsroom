@@ -1,6 +1,6 @@
 # EDSS Florida Newsroom
 
-Static digital newsroom for [news.edssflorida.org](https://news.edssflorida.org). Built with Astro and published as a Cloudflare Pages static export.
+Static digital newsroom for [news.edssflorida.org](https://news.edssflorida.org). Built with Astro and deployed with Cloudflare Workers Static Assets.
 
 Mission: **Explore. Discover. Shop. Support.**
 
@@ -23,20 +23,29 @@ npm run build
 
 `npm run build` runs `astro check` and then writes a static bundle to `dist/`.
 
-## Cloudflare Pages
+## Cloudflare Workers Static Assets
+
+This project uses `output: 'static'` and does **not** use the Cloudflare SSR adapter. [`wrangler.jsonc`](./wrangler.jsonc) points Workers at the Astro `dist/` directory and serves `404.html` for unknown routes.
+
+Cloudflare Workers Builds should use:
 
 | Setting | Value |
 | --- | --- |
-| Framework preset | Astro |
 | Build command | `npm run build` |
-| Build output directory | `dist` |
-| Root directory | `/` |
+| Deploy command | `npx wrangler deploy` |
+| Worker name | `edss-florida-newsroom` |
+| Static assets directory | `./dist` (`wrangler.jsonc`) |
 | Node version | `22` (`NODE_VERSION=22`) |
 | Production branch | `main` |
 
-This project uses `output: 'static'` and does **not** use the Cloudflare SSR adapter. Pages should serve the files in `dist/` as a static site.
+Local deploy after a successful build:
 
-Custom domain cutover for `news.edssflorida.org` is a one-time human setup step.
+```bash
+npm run build
+npx wrangler deploy
+```
+
+The Worker is bound to `news.edssflorida.org`. Custom domain DNS remains a one-time human setup step.
 
 ## Publish a new article
 
@@ -59,7 +68,7 @@ Custom domain cutover for `news.edssflorida.org` is a one-time human setup step.
 3. Optional fields: `author`, `if_you_go` (`dates`, `hours`, `address`, `admission`, `parking`, `website`), and `sources`.
 4. Keep `draft: true` until the story has passed editorial QA.
 5. Set `draft: false` only when the article is approved to go live.
-6. Commit and push. Cloudflare Pages rebuilds from the production branch.
+6. Commit and push. Cloudflare Workers Builds rebuilds from the production branch.
 
 Draft articles, including the underscore template, are excluded from the homepage, category pages, article routes, and `/rss.xml`.
 
