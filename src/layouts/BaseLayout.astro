@@ -1,0 +1,54 @@
+---
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/source-serif-4';
+import '@fontsource-variable/source-sans-3';
+import '../styles/global.css';
+import SeoHead from '../components/SeoHead.astro';
+import Masthead from '../components/Masthead.astro';
+import CategoryNav from '../components/CategoryNav.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  type?: 'website' | 'article';
+  image?: string;
+  publishedDate?: Date;
+  modifiedDate?: Date;
+  currentCategory?: string;
+}
+
+const {
+  title,
+  description,
+  type,
+  image,
+  publishedDate,
+  modifiedDate,
+  currentCategory,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <SeoHead
+      title={title}
+      description={description}
+      pathname={Astro.url.pathname}
+      type={type}
+      image={image}
+      publishedDate={publishedDate}
+      modifiedDate={modifiedDate}
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+    <Masthead />
+    <CategoryNav currentSlug={currentCategory} />
+    <main id="content" class="page-main wrap">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

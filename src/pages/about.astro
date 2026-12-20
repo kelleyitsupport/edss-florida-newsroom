@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../lib/site';
+---
+
+<BaseLayout
+  title="About the Newsroom"
+  description="Mission, guiding philosophy, and verification standards for the EDSS Florida newsroom."
+>
+  <article class="prose-page">
+    <p class="eyebrow">About</p>
+    <h1 class="page-title">The EDSS Florida newsroom</h1>
+    <p class="deck">
+      A digital publication for Florida residents and visitors who want a clear, verified way to
+      find markets, makers, and local gatherings.
+    </p>
+
+    <h2>Mission</h2>
+    <p><strong>{SITE.tagline}</strong></p>
+    <p>
+      EDSS Florida connects people with farmers markets, local makers, market organizers, city
+      events, and independent local experiences through community journalism. The newsroom lives at{' '}
+      <a href={SITE.url}>{SITE.domain}</a> and sits alongside{' '}
+      <a href={SITE.parentUrl}>edssflorida.org</a>.
+    </p>
+
+    <h2>Guiding philosophy</h2>
+    <p>
+      Community first. Relationships second. Content third. Platform growth as a natural result.
+    </p>
+
+    <h2>Editorial and verification standards</h2>
+    <p>
+      The desk writes in a warm Florida voice with the narrative care of a travel and food section
+      and the plain clarity of a weekend service page. Every reported item is expected to carry a
+      specific headline, a one-sentence subhead, a scene-setting opening, and a clear explanation of
+      why the story matters now.
+    </p>
+    <p>
+      Before publication, the newsroom confirms the event name, date, start and end time, street
+      address, organizer, admission, registration, parking, official URL, and last-verified date
+      against official sources. Unconfirmed details are marked <strong>UNCONFIRMED</strong> or left
+      out. Similar names are never treated as proof that two accounts or organizations are the same.
+    </p>
+    <p>
+      The newsroom does not invent dates, prices, vendor lineups, quotes, or personal attendance,
+      and it does not imply an unconfirmed official partnership. Service stories close with an
+      “If You Go” box covering dates, hours, street address, admission, parking, and the official
+      website, followed by source attribution.
+    </p>
+    <p>
+      Coverage is organized across seven desks: The Florida Market Report, Meet Your Maker, Meet
+      Your Market, Around Florida This Weekend, The Local Scoop, Worth the Trip, and Market Insider.
+    </p>
+  </article>
+</BaseLayout>

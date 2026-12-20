@@ -1,0 +1,100 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Submit a Community Tip"
+  description="Share a Florida market update, maker note, or upcoming community event with the EDSS Florida newsroom."
+>
+  <article class="prose-page">
+    <p class="eyebrow">Community desk</p>
+    <h1 class="page-title">Send a tip to the newsroom</h1>
+    <p class="deck">
+      Market organizers, makers, and residents can share updates, vendor notes, or upcoming events.
+      This form prepares a clean note you can copy. It does not send anything on its own.
+    </p>
+  </article>
+
+  <section class="form-panel">
+    <form id="tip-form" class="form-grid">
+      <label>
+        Your name
+        <input name="name" type="text" autocomplete="name" required />
+      </label>
+      <label>
+        Email or phone
+        <input name="contact" type="text" autocomplete="email" required />
+      </label>
+      <label>
+        I am a
+        <select name="role" required>
+          <option value="">Choose one</option>
+          <option>Market organizer</option>
+          <option>Maker or vendor</option>
+          <option>Resident or visitor</option>
+          <option>Other community partner</option>
+        </select>
+      </label>
+      <label>
+        City and county
+        <input name="place" type="text" placeholder="Example: DeLand, Volusia County" />
+      </label>
+      <label>
+        Official website or source URL
+        <input name="url" type="url" placeholder="https://" />
+      </label>
+      <label>
+        What should the newsroom know?
+        <textarea
+          name="details"
+          required
+          placeholder="Share the market update, vendor tip, or event details. Include dates, hours, and address only if you can point to an official source."
+        ></textarea>
+      </label>
+      <button type="submit">Prepare my note</button>
+      <p class="form-status" id="tip-status" role="status"></p>
+    </form>
+    <label>
+      Prepared note
+      <textarea id="tip-output" readonly placeholder="Your prepared note will appear here."></textarea>
+    </label>
+    <p>
+      After you copy the note, send it through the contact path on{' '}
+      <a href="https://edssflorida.org">edssflorida.org</a>. The newsroom will verify every date,
+      address, and organizer name before anything is published. Please do not include private
+      personal information beyond a way to reach you.
+    </p>
+  </section>
+</BaseLayout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('#tip-form');
+  const output = document.querySelector<HTMLTextAreaElement>('#tip-output');
+  const status = document.querySelector<HTMLElement>('#tip-status');
+
+  form?.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (!form || !output || !status) return;
+
+    const data = new FormData(form);
+    const note = [
+      'EDSS Florida community tip',
+      `Name: ${data.get('name') ?? ''}`,
+      `Contact: ${data.get('contact') ?? ''}`,
+      `Role: ${data.get('role') ?? ''}`,
+      `Place: ${data.get('place') ?? ''}`,
+      `Official source: ${data.get('url') ?? ''}`,
+      '',
+      String(data.get('details') ?? ''),
+    ].join('\n');
+
+    output.value = note;
+
+    try {
+      await navigator.clipboard.writeText(note);
+      status.textContent = 'Note prepared and copied. Send it through edssflorida.org.';
+    } catch {
+      status.textContent = 'Note prepared below. Copy it and send it through edssflorida.org.';
+    }
+  });
+</script>

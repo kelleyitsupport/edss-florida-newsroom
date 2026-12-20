@@ -1,0 +1,52 @@
+---
+import { SITE, absoluteUrl } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+  pathname: string;
+  type?: 'website' | 'article';
+  image?: string;
+  publishedDate?: Date;
+  modifiedDate?: Date;
+}
+
+const {
+  title,
+  description,
+  pathname,
+  type = 'website',
+  image,
+  publishedDate,
+  modifiedDate,
+} = Astro.props;
+
+const canonical = absoluteUrl(pathname);
+const pageTitle = title === SITE.name ? `${SITE.name} · ${SITE.tagline}` : `${title} · ${SITE.name}`;
+const ogImage = absoluteUrl(image && image.trim() ? image : '/og-default.svg');
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{pageTitle}</title>
+<meta name="description" content={description} />
+<meta name="generator" content={Astro.generator} />
+<link rel="canonical" href={canonical} />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="alternate" type="application/rss+xml" title={`${SITE.name} RSS`} href="/rss.xml" />
+
+<meta property="og:site_name" content={SITE.name} />
+<meta property="og:locale" content={SITE.locale} />
+<meta property="og:type" content={type} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={ogImage} />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImage} />
+
+{publishedDate && <meta property="article:published_time" content={publishedDate.toISOString()} />}
+{modifiedDate && <meta property="article:modified_time" content={modifiedDate.toISOString()} />}

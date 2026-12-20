@@ -1,0 +1,53 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { CATEGORIES, getCategoryBySlug } from '../../lib/categories';
+import { getPublishedArticles } from '../../lib/articles';
+
+export function getStaticPaths() {
+  return CATEGORIES.map((category) => ({
+    params: { slug: category.slug },
+  }));
+}
+
+const { slug } = Astro.params;
+const category = getCategoryBySlug(slug ?? '');
+
+if (!category) {
+  throw new Error(`Unknown category: ${slug}`);
+}
+
+const articles = (await getPublishedArticles()).filter(
+  (article) => article.data.category === category.name,
+);
+---
+
+<BaseLayout
+  title={category.name}
+  description={category.description}
+  currentCategory={category.slug}
+>
+  <section class="section">
+    <p class="eyebrow">Category</p>
+    <h1 class="page-title">{category.name}</h1>
+    <p class="deck">{category.description}</p>
+  </section>
+
+  {
+    articles.length > 0 ? (
+      <div class="story-grid">
+        {articles.map((article) => (
+          <ArticleCard article={article} />
+        ))}
+      </div>
+    ) : (
+      <section class="empty-panel">
+        <h2>No published stories in this desk yet</h2>
+        <p>
+          Reporting for {category.name} will appear here after the facts are verified. The newsroom
+          will not fill this page with placeholder dates, prices, or vendor lists.
+        </p>
+      </section>
+    )
+  }
+</BaseLayout>
