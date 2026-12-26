@@ -9,7 +9,7 @@ county: "Orange, Miami-Dade, Marion, Duval, Alachua, Lee, St. Johns, and Sarasot
 official_url: "https://www.itsmymaitland.com/m/newsflash/Home/Detail/657"
 featured_image: "/images/florida-market-schedule-update-dec-26-27-2026.jpg"
 featured_image_alt: "Mid-century screenprint editorial illustration of a sunlit Florida coastal road curving past a white farmers market canopy tent, wooden crates of oranges and leafy greens, and sabal palms."
-draft: true
+draft: false
 author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Saturday, Dec. 26, 2026, and Sunday, Dec. 27, 2026 (with Jan. 2–3, 2027 dates where officially listed)"
