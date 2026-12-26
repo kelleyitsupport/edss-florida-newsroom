@@ -76,3 +76,34 @@ export function hasIfYouGo(article: Article) {
   if (!box) return false;
   return Object.values(box).some((value) => Boolean(value && String(value).trim()));
 }
+
+export function featuredImageAlt(article: Article) {
+  const alt = article.data.featured_image_alt?.trim();
+  if (alt) return alt;
+  return article.data.title;
+}
+
+export function searchBlob(article: Article) {
+  return [
+    article.data.title,
+    article.data.subhead,
+    article.data.category,
+    article.data.city,
+    article.data.county,
+    article.data.author,
+  ]
+    .join(' ')
+    .toLowerCase();
+}
+
+export function relatedArticles(current: Article, articles: Article[], limit = 3) {
+  const sameDesk = articles.filter(
+    (article) =>
+      article.id !== current.id && article.data.category === current.data.category,
+  );
+  const others = articles.filter(
+    (article) =>
+      article.id !== current.id && article.data.category !== current.data.category,
+  );
+  return [...sameDesk, ...others].slice(0, limit);
+}

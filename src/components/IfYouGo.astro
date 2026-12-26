@@ -9,22 +9,25 @@ interface Props {
 }
 
 const fields = [
-  ['Dates', Astro.props.dates],
-  ['Hours', Astro.props.hours],
-  ['Street Address', Astro.props.address],
-  ['Admission', Astro.props.admission],
-  ['Parking', Astro.props.parking],
-  ['Official Website', Astro.props.website],
+  ['Dates', Astro.props.dates, 'dates'],
+  ['Hours', Astro.props.hours, 'hours'],
+  ['Street Address', Astro.props.address, 'address'],
+  ['Admission', Astro.props.admission, 'admission'],
+  ['Parking', Astro.props.parking, 'parking'],
+  ['Official Website', Astro.props.website, 'website'],
 ].filter(([, value]) => Boolean(value && String(value).trim()));
 ---
 
 {
   fields.length > 0 && (
-    <aside class="if-you-go" aria-labelledby="if-you-go-heading">
-      <h2 id="if-you-go-heading">If You Go</h2>
+    <aside class="if-you-go" id="if-you-go" aria-labelledby="if-you-go-heading">
+      <div class="if-you-go__head">
+        <p class="eyebrow">Field card</p>
+        <h2 id="if-you-go-heading">If You Go</h2>
+      </div>
       <dl>
-        {fields.map(([label, value]) => (
-          <div>
+        {fields.map(([label, value, key]) => (
+          <div class={`if-you-go__item if-you-go__item--${key}`}>
             <dt>{label}</dt>
             <dd>
               {label === 'Official Website' ? (

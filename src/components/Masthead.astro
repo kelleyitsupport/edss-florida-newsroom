@@ -1,6 +1,14 @@
 ---
 import { SITE } from '../lib/site';
+import { CATEGORIES } from '../lib/categories';
 
+interface Props {
+  currentCategory?: string;
+  showMasthead?: boolean;
+}
+
+const { currentCategory, showMasthead = false } = Astro.props;
+const pathname = Astro.url.pathname;
 const today = new Date().toLocaleDateString('en-US', {
   weekday: 'long',
   month: 'long',
@@ -9,16 +17,87 @@ const today = new Date().toLocaleDateString('en-US', {
 });
 ---
 
-<header class="site-header">
-  <div class="wrap masthead">
-    <p class="masthead__kicker">Florida digital newsroom</p>
-    <p class="masthead__title">
-      <a href="/">{SITE.name}</a>
-    </p>
-    <p class="masthead__tagline">{SITE.tagline}</p>
-    <div class="masthead__meta">
-      <span>{SITE.domain}</span>
-      <span>{today}</span>
+<div class="site-chrome">
+  <header class="site-header">
+    <div class="site-header__bar wrap">
+      <a class="brand" href="/">
+        <span class="brand__mark" aria-hidden="true">EDSS</span>
+        <span class="brand__text">
+          <span class="brand__name">
+            <span class="brand__name-full">EDSS Florida Newsroom</span>
+            <span class="brand__name-short">Newsroom</span>
+          </span>
+          <span class="brand__tagline">{SITE.tagline}</span>
+        </span>
+      </a>
+
+      <nav class="site-header__links" aria-label="Newsroom">
+        <a href="/" aria-current={pathname === '/' ? 'page' : undefined}>Home</a>
+        <a href="/about/" aria-current={pathname.startsWith('/about') ? 'page' : undefined}>About</a>
+        <a href="/submit/" aria-current={pathname.startsWith('/submit') ? 'page' : undefined}>Tips</a>
+        <a href={SITE.parentUrl}>edssflorida.org</a>
+      </nav>
+
+      <a class="header-cta" href="/#newsletter">
+        <span class="header-cta__full">Monthly Newsletter</span>
+        <span class="header-cta__short">Newsletter</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        data-nav-toggle
+      >
+        Menu
+      </button>
     </div>
-  </div>
-</header>
+
+    <div class="mobile-nav wrap" id="mobile-nav" hidden data-mobile-nav>
+      <a href="/">Home</a>
+      <a href="/about/">About</a>
+      <a href="/submit/">Share a tip</a>
+      <a href="/rss.xml">RSS</a>
+      <a href={SITE.parentUrl}>edssflorida.org</a>
+      <a href="/#newsletter">Monthly Newsletter</a>
+    </div>
+  </header>
+
+  {
+    showMasthead && (
+      <div class="masthead wrap">
+        <p class="masthead__kicker">Florida market desk · {today}</p>
+        <p class="masthead__title">
+          <a href="/">EDSS Florida Newsroom</a>
+        </p>
+        <p class="masthead__tagline">{SITE.tagline}</p>
+        <p class="masthead__deck">
+          Verified farmers markets, makers, weekend hours, and Florida outings worth the drive.
+        </p>
+      </div>
+    )
+  }
+
+  <nav class="category-nav" aria-label="Editorial categories">
+    <div class="wrap">
+      <ul class="category-nav__list">
+        <li>
+          <a href="/" aria-current={pathname === '/' ? 'page' : undefined}>All desks</a>
+        </li>
+        {
+          CATEGORIES.map((category) => (
+            <li>
+              <a
+                href={`/category/${category.slug}/`}
+                aria-current={currentCategory === category.slug ? 'page' : undefined}
+              >
+                {category.short}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </nav>
+</div>

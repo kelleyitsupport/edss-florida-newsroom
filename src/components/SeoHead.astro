@@ -22,7 +22,10 @@ const {
 } = Astro.props;
 
 const canonical = absoluteUrl(pathname);
-const pageTitle = title === SITE.name ? `${SITE.name} · ${SITE.tagline}` : `${title} · ${SITE.name}`;
+const pageTitle =
+  title === SITE.name || title === SITE.shortName
+    ? `${SITE.shortName} · ${SITE.tagline}`
+    : `${title} · ${SITE.shortName}`;
 const ogImage = absoluteUrl(image && image.trim() ? image : '/og-default.svg');
 ---
 

@@ -1,6 +1,6 @@
 # EDSS Florida Newsroom
 
-Static digital newsroom for [news.edssflorida.org](https://news.edssflorida.org). Built with Astro and deployed with Cloudflare Workers Static Assets.
+Static digital newsroom for [news.edssflorida.org](https://news.edssflorida.org). Built with Astro and deployed with Cloudflare Workers Static Assets, plus a Worker route for the monthly newsletter.
 
 Mission: **Explore. Discover. Shop. Support.**
 
@@ -13,7 +13,13 @@ npm install
 npm run dev
 ```
 
-The local site runs at `http://localhost:4321`.
+The local site runs at `http://localhost:4321`. Newsletter signup posts to `/api/newsletter`, which is served by the Worker. After a production build, preview the full stack with:
+
+```bash
+npm run build
+npx wrangler d1 execute NEWSLETTER_DB --local --file=./migrations/0001_newsletter_subscribers.sql
+npx wrangler dev
+```
 
 ## Production build
 
@@ -25,7 +31,9 @@ npm run build
 
 ## Cloudflare Workers Static Assets
 
-This project uses `output: 'static'` and does **not** use the Cloudflare SSR adapter. [`wrangler.jsonc`](./wrangler.jsonc) points Workers at the Astro `dist/` directory and serves `404.html` for unknown routes.
+This project uses `output: 'static'` and does **not** use the Cloudflare SSR adapter. [`wrangler.jsonc`](./wrangler.jsonc) points Workers at the Astro `dist/` directory, serves `404.html` for unknown routes, and sends `/api/*` through [`worker/index.ts`](./worker/index.ts). Non-API requests are forwarded to `env.ASSETS.fetch(request)`.
+
+The monthly newsletter writes to the D1 database `edss-newsletter` through the `NEWSLETTER_DB` binding.
 
 Cloudflare Workers Builds should use:
 
@@ -65,7 +73,7 @@ The Worker is bound to `news.edssflorida.org`. Custom domain DNS remains a one-t
    draft: true
    ```
 
-3. Optional fields: `author`, `if_you_go` (`dates`, `hours`, `address`, `admission`, `parking`, `website`), and `sources`.
+3. Optional fields: `author`, `featured_image_alt`, `if_you_go` (`dates`, `hours`, `address`, `admission`, `parking`, `website`), and `sources`.
 4. Keep `draft: true` until the story has passed editorial QA.
 5. Set `draft: false` only when the article is approved to go live.
 6. Commit and push. Cloudflare Workers Builds rebuilds from the production branch.

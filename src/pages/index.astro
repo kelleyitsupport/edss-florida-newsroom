@@ -1,23 +1,31 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import ArticleCard from '../components/ArticleCard.astro';
+import NewsletterForm from '../components/NewsletterForm.astro';
 import { CATEGORIES } from '../lib/categories';
+import { FILTER_REGIONS } from '../lib/regions';
 import { SITE } from '../lib/site';
 import {
   articlePath,
+  featuredImageAlt,
   formatEditorialDate,
+  formatShortDate,
   getPublishedArticles,
+  locationLine,
 } from '../lib/articles';
+import { readingLabel } from '../lib/reading';
 
 const articles = await getPublishedArticles();
 const lead = articles[0];
-const weekendStories = articles.filter(
-  (article) => article.data.category === 'Around Florida This Weekend',
-);
-const latest = articles.slice(lead ? 1 : 0);
+const deskStories = articles.slice(1, 6);
+const leadPlace = lead ? locationLine(lead) : '';
 ---
 
-<BaseLayout title={SITE.name} description={SITE.description}>
+<BaseLayout
+  title={SITE.shortName}
+  description="The place to go for verified Florida market info: farmers markets, makers, weekend hours, and seasonal fairs."
+  showMasthead
+>
   {
     articles.length === 0 ? (
       <section class="launch-note">
@@ -28,108 +36,201 @@ const latest = articles.slice(lead ? 1 : 0);
           community weekends. Stories will appear here after dates, places, and official details
           are verified.
         </p>
-        <p>
-          Until the first dispatches are published, this masthead is the welcome: community first,
-          relationships second, content third. No market dates, prices, vendor lineups, or quotes
-          will be invented to fill the page.
-        </p>
-        <p>
-          Read the <a href="/about/">mission and verification standards</a>, or
-          <a href="/submit/">send a community tip</a>.
-        </p>
       </section>
     ) : (
       <>
         {lead && (
-          <section class="hero">
-            <div>
-              <p class="eyebrow">Featured · {lead.data.category}</p>
-              <h1 class="hero__title">
-                <a href={articlePath(lead)}>{lead.data.title}</a>
-              </h1>
-              <p class="hero__deck">{lead.data.subhead}</p>
-              <p class="meta-row">
-                <span>{lead.data.author}</span>
-                <span>{formatEditorialDate(lead.data.published_date)}</span>
-                <span class="verified-badge">
-                  Last verified {formatEditorialDate(lead.data.last_verified)}
-                </span>
-              </p>
-            </div>
-            <a class="hero__media" href={articlePath(lead)}>
-              {lead.data.featured_image ? (
-                <img src={lead.data.featured_image} alt="" />
-              ) : (
-                <div class="hero__placeholder">EDSS Florida</div>
-              )}
-            </a>
+          <section class="hero-layout">
+            <article class="hero">
+              <a class="hero__media" href={articlePath(lead)}>
+                {lead.data.featured_image ? (
+                  <img src={lead.data.featured_image} alt={featuredImageAlt(lead)} />
+                ) : (
+                  <div class="hero__placeholder">EDSS Florida</div>
+                )}
+              </a>
+              <div class="hero__copy">
+                <p class="chip-row">
+                  <span class="category-badge">{lead.data.category}</span>
+                  <span class="verified-badge">
+                    Verified {formatShortDate(lead.data.last_verified)}
+                  </span>
+                  {lead.data.city && <span class="place-pill">{lead.data.city}</span>}
+                  {lead.data.county && <span class="place-pill">{lead.data.county}</span>}
+                </p>
+                <h1 class="hero__title">
+                  <a href={articlePath(lead)}>{lead.data.title}</a>
+                </h1>
+                <p class="hero__deck">{lead.data.subhead}</p>
+                <p class="meta-row">
+                  <span>{lead.data.author}</span>
+                  <span>{formatEditorialDate(lead.data.published_date)}</span>
+                  {leadPlace && <span>{leadPlace}</span>}
+                  <span>{readingLabel(lead.body)}</span>
+                </p>
+                <a class="hero__cta" href={articlePath(lead)}>Read the verified story</a>
+              </div>
+            </article>
+
+            <aside class="market-desk" aria-labelledby="market-desk-heading">
+              <p class="eyebrow">Market desk</p>
+              <h2 id="market-desk-heading">Fresh Off the Market Desk</h2>
+              <ul class="market-desk__list">
+                {deskStories.map((article) => (
+                  <li class="market-desk__item">
+                    <p class="eyebrow">{article.data.category}</p>
+                    <h3>
+                      <a href={articlePath(article)}>{article.data.title}</a>
+                    </h3>
+                    <p>
+                      {article.data.city || 'Florida'}
+                      {' · '}
+                      Verified {formatShortDate(article.data.last_verified)}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </aside>
           </section>
         )}
 
-        <section class="weekend-strip">
-          <p class="rule-label">Around Florida This Weekend</p>
-          {weekendStories.length > 0 ? (
-            <div class="weekend-strip__list">
-              {weekendStories.map((article) => (
-                <article class="weekend-card">
-                  <p class="eyebrow">{article.data.city || 'Florida'}</p>
-                  <h3>
-                    <a href={articlePath(article)}>{article.data.title}</a>
-                  </h3>
-                  <p>{article.data.subhead}</p>
-                </article>
-              ))}
+        <section class="section" id="browse">
+          <p class="rule-label">Find a market story</p>
+          <div class="filters" data-story-filters>
+            <div class="filter-chips" role="group" aria-label="Filter by category">
+              <button class="filter-chip" type="button" data-category-filter="all" aria-pressed="true">
+                All
+              </button>
+              {
+                CATEGORIES.map((category) => (
+                  <button
+                    class="filter-chip"
+                    type="button"
+                    data-category-filter={category.name}
+                    aria-pressed="false"
+                  >
+                    {category.short}
+                  </button>
+                ))
+              }
             </div>
-          ) : (
-            <div class="empty-panel">
-              <h2>Weekend listings will wait for confirmed facts</h2>
-              <p>
-                This strip is reserved for verified markets and community events. Dates, hours,
-                addresses, and admission notes will appear only after they are checked against
-                official sources.
-              </p>
+            <div class="filter-controls">
+              <label>
+                Search city, market, or weekend
+                <input
+                  type="search"
+                  data-story-search
+                  placeholder="Try Ocala, Lakeland, Oviedo, or Sunday"
+                />
+              </label>
+              <label>
+                Region
+                <select data-region-filter>
+                  {FILTER_REGIONS.map((region) => (
+                    <option value={region}>{region}</option>
+                  ))}
+                </select>
+              </label>
             </div>
-          )}
+            <p class="filter-status" data-filter-status>
+              Showing {Math.max(articles.length - 1, 0)} verified {articles.length - 1 === 1 ? 'story' : 'stories'}
+            </p>
+          </div>
         </section>
 
         <section class="section">
-          <p class="rule-label">Latest stories</p>
-          {latest.length > 0 ? (
-            <div class="story-grid">
-              {latest.map((article) => (
-                <ArticleCard article={article} />
-              ))}
-            </div>
-          ) : (
-            <div class="empty-panel">
-              <h2>More reported stories will follow</h2>
-              <p>
-                The featured welcome note is the first published item. Additional market, maker, and
-                weekend stories will join this grid after verification.
-              </p>
-            </div>
-          )}
+          <p class="rule-label">Across Florida</p>
+          <div class="story-grid" data-story-grid>
+            {articles.map((article, index) => (
+              <ArticleCard article={article} featured={index === 0} hidden={index === 0} />
+            ))}
+          </div>
+          <div class="empty-panel" data-empty-results hidden>
+            <h2>No stories match that search yet</h2>
+            <p>Try another city, a market name, or reset the filters to see the full desk.</p>
+          </div>
         </section>
       </>
     )
   }
+
+  <section class="newsletter-feature" id="newsletter">
+    <div>
+      <p class="eyebrow">The Monthly Florida Market Dispatch</p>
+      <h2>Florida market intel, once a month.</h2>
+      <p>
+        Subscribe for verified Florida market openings, seasonal fairs, and weekend guides.
+        One dispatch a month. No spam.
+      </p>
+    </div>
+    <NewsletterForm id="home-newsletter" source="homepage" variant="feature" />
+  </section>
 
   <section class="section">
     <p class="rule-label">The seven desks</p>
     <div class="category-grid">
       {
         CATEGORIES.map((category) => (
-          <article class="story-card">
-            <div class="story-card__body">
-              <p class="eyebrow">{category.short}</p>
-              <h3>
-                <a href={`/category/${category.slug}/`}>{category.name}</a>
-              </h3>
-              <p>{category.description}</p>
-            </div>
+          <article class="category-card">
+            <p class="eyebrow">{category.short}</p>
+            <h3>
+              <a href={`/category/${category.slug}/`}>{category.name}</a>
+            </h3>
+            <p>{category.description}</p>
           </article>
         ))
       }
     </div>
   </section>
 </BaseLayout>
+
+<script>
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-story-card]')];
+  const chips = [...document.querySelectorAll<HTMLButtonElement>('[data-category-filter]')];
+  const search = document.querySelector<HTMLInputElement>('[data-story-search]');
+  const region = document.querySelector<HTMLSelectElement>('[data-region-filter]');
+  const status = document.querySelector<HTMLElement>('[data-filter-status]');
+  const empty = document.querySelector<HTMLElement>('[data-empty-results]');
+
+  let category = 'all';
+
+  function applyFilters() {
+    const query = (search?.value ?? '').trim().toLowerCase();
+    const selectedRegion = region?.value ?? 'All Florida';
+    let visible = 0;
+    const filtering = category !== 'all' || Boolean(query) || selectedRegion !== 'All Florida';
+
+    for (const card of cards) {
+      const matchesCategory = category === 'all' || card.dataset.category === category;
+      const matchesSearch = !query || (card.dataset.search ?? '').includes(query);
+      const cardRegions = (card.dataset.regions ?? 'All Florida').split('|');
+      const matchesRegion =
+        selectedRegion === 'All Florida' ||
+        cardRegions.includes('All Florida') ||
+        cardRegions.includes(selectedRegion);
+      const hideLead = !filtering && card.classList.contains('story-card--featured');
+      const show = matchesCategory && matchesSearch && matchesRegion && !hideLead;
+      card.hidden = !show;
+      if (show) visible += 1;
+    }
+
+    if (status) {
+      status.textContent = `Showing ${visible} verified ${visible === 1 ? 'story' : 'stories'}`;
+    }
+    if (empty) empty.hidden = visible !== 0;
+  }
+
+  for (const chip of chips) {
+    chip.addEventListener('click', () => {
+      category = chip.dataset.categoryFilter ?? 'all';
+      for (const other of chips) {
+        other.setAttribute('aria-pressed', String(other === chip));
+      }
+      applyFilters();
+    });
+  }
+
+  search?.addEventListener('input', applyFilters);
+  region?.addEventListener('change', applyFilters);
+  applyFilters();
+</script>
