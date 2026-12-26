@@ -1,21 +1,39 @@
 ---
 import type { Article } from '../lib/articles';
-import { articlePath, formatShortDate, locationLine } from '../lib/articles';
+import {
+  articlePath,
+  featuredImageAlt,
+  formatShortDate,
+  locationLine,
+  searchBlob,
+} from '../lib/articles';
+import { regionsForPlace } from '../lib/regions';
+import { readingLabel } from '../lib/reading';
 
 interface Props {
   article: Article;
+  featured?: boolean;
+  hidden?: boolean;
 }
 
-const { article } = Astro.props;
+const { article, featured = false, hidden = false } = Astro.props;
 const href = articlePath(article);
 const place = locationLine(article);
+const regions = regionsForPlace(article.data.city, article.data.county);
 ---
 
-<article class="story-card">
-  <a class="card__media" href={href} tabindex="-1" aria-hidden="true">
+<article
+  class:list={['story-card', featured && 'story-card--featured']}
+  hidden={hidden}
+  data-story-card
+  data-category={article.data.category}
+  data-regions={regions.join('|')}
+  data-search={searchBlob(article)}
+>
+  <a class="card__media" href={href}>
     {
       article.data.featured_image ? (
-        <img src={article.data.featured_image} alt="" />
+        <img src={article.data.featured_image} alt={featuredImageAlt(article)} />
       ) : (
         <div class="card__placeholder">{article.data.category}</div>
       )
@@ -25,9 +43,20 @@ const place = locationLine(article);
     <p class="eyebrow">{article.data.category}</p>
     <h3><a href={href}>{article.data.title}</a></h3>
     <p>{article.data.subhead}</p>
+    <p class="chip-row">
+      {
+        article.data.city && (
+          <span class="place-pill">{article.data.city}</span>
+        )
+      }
+      <span class="verified-badge">
+        Verified {formatShortDate(article.data.last_verified)}
+      </span>
+    </p>
     <p class="meta-row">
       <span>{formatShortDate(article.data.published_date)}</span>
       {place && <span>{place}</span>}
+      <span>{readingLabel(article.body)}</span>
     </p>
   </div>
 </article>

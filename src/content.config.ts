@@ -39,6 +39,7 @@ const articles = defineCollection({
     county: optionalText,
     official_url: optionalText,
     featured_image: optionalText,
+    featured_image_alt: optionalText,
     draft: z.boolean().default(true),
     author: z.string().default('EDSS Florida Newsroom'),
     if_you_go: ifYouGoSchema,

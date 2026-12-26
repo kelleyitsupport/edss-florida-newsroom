@@ -1,5 +1,5 @@
 export const SITE = {
-  name: 'EDSS Florida',
+  name: 'EDSS Florida Newsroom',
   shortName: 'EDSS Florida Newsroom',
   domain: 'news.edssflorida.org',
   url: 'https://news.edssflorida.org',

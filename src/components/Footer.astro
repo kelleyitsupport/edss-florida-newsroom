@@ -1,23 +1,28 @@
 ---
 import { SITE } from '../lib/site';
+import NewsletterForm from './NewsletterForm.astro';
 ---
 
 <footer class="site-footer">
   <div class="wrap site-footer__grid">
     <div>
-      <strong>{SITE.name}</strong>
+      <p class="site-footer__brand">{SITE.shortName}</p>
       <p>
         {SITE.tagline} Community reporting on Florida markets, makers, and weekends worth planning
         with care.
       </p>
-    </div>
-    <div>
-      <p>
-        <a href="/about/">Editorial standards</a><br />
-        <a href="/submit/">Share a community tip</a><br />
-        <a href="/rss.xml">RSS feed</a><br />
+      <p class="site-footer__links">
+        <a href="/about/">Editorial standards</a>
+        <a href="/submit/">Share a community tip</a>
+        <a href="/rss.xml">RSS feed</a>
         <a href={SITE.parentUrl}>edssflorida.org</a>
       </p>
+    </div>
+    <div class="site-footer__signup">
+      <p class="eyebrow">Monthly Florida Market Dispatch</p>
+      <h2>One note a month. No spam.</h2>
+      <p>Verified openings, seasonal fairs, and weekend guides for the region you choose.</p>
+      <NewsletterForm id="footer-newsletter" source="footer" variant="compact" />
     </div>
   </div>
 </footer>

@@ -2,15 +2,21 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import IfYouGo from '../../components/IfYouGo.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import NewsletterForm from '../../components/NewsletterForm.astro';
 import { SITE } from '../../lib/site';
 import { categoryPath } from '../../lib/categories';
+import { readingLabel } from '../../lib/reading';
 import {
   articleCategory,
+  featuredImageAlt,
   formatEditorialDate,
+  formatShortDate,
   getPublishedArticles,
   hasIfYouGo,
   locationLine,
   normalizeSources,
+  relatedArticles,
 } from '../../lib/articles';
 
 export async function getStaticPaths() {
@@ -27,6 +33,8 @@ const category = articleCategory(article);
 const place = locationLine(article);
 const sources = normalizeSources(article);
 const officialUrl = article.data.official_url.trim();
+const related = relatedArticles(article, await getPublishedArticles());
+const showIfYouGo = hasIfYouGo(article) && article.data.if_you_go;
 ---
 
 <BaseLayout
@@ -40,25 +48,36 @@ const officialUrl = article.data.official_url.trim();
 >
   <article class="article-shell">
     <header class="article-header">
-      <p class="eyebrow">
-        <a href={categoryPath(article.data.category)}>{article.data.category}</a>
+      <p class="chip-row">
+        <a class="category-badge" href={categoryPath(article.data.category)}>
+          {article.data.category}
+        </a>
+        <span class="verified-badge">
+          Verified {formatShortDate(article.data.last_verified)}
+        </span>
+        {article.data.city && <span class="place-pill">{article.data.city}</span>}
+        {article.data.county && <span class="place-pill">{article.data.county}</span>}
       </p>
       <h1 class="article-title">{article.data.title}</h1>
       <p class="article-deck">{article.data.subhead}</p>
       <p class="meta-row">
         <span>{article.data.author || SITE.defaultAuthor}</span>
-        <span>{formatEditorialDate(article.data.published_date)}</span>
+        <span>Published {formatEditorialDate(article.data.published_date)}</span>
+        <span>Last verified {formatEditorialDate(article.data.last_verified)}</span>
         {place && <span>{place}</span>}
-        <span class="verified-badge">
-          Last verified {formatEditorialDate(article.data.last_verified)}
-        </span>
+        <span>{readingLabel(article.body)}</span>
       </p>
+      <div class="article-actions">
+        {showIfYouGo && <a href="#if-you-go">Jump to If You Go</a>}
+        <button type="button" data-copy-link>Copy Link / Share</button>
+      </div>
     </header>
 
     {
       article.data.featured_image && (
         <figure class="article-figure">
-          <img src={article.data.featured_image} alt="" />
+          <img src={article.data.featured_image} alt={featuredImageAlt(article)} />
+          <figcaption>{featuredImageAlt(article)}</figcaption>
         </figure>
       )
     }
@@ -67,13 +86,10 @@ const officialUrl = article.data.official_url.trim();
       <Content />
     </div>
 
-    {
-      hasIfYouGo(article) && article.data.if_you_go && (
-        <IfYouGo {...article.data.if_you_go} />
-      )
-    }
+    {showIfYouGo && article.data.if_you_go && <IfYouGo {...article.data.if_you_go} />}
 
     <section class="source-block">
+      <p class="eyebrow">Verified sources</p>
       <h2>Sources</h2>
       {
         officialUrl || sources.length > 0 ? (
@@ -95,6 +111,29 @@ const officialUrl = article.data.official_url.trim();
       }
     </section>
 
+    <aside class="newsletter-inline" id="newsletter">
+      <p class="eyebrow">The Monthly Florida Market Dispatch</p>
+      <h2>Keep this desk in your inbox</h2>
+      <p>
+        One monthly note with verified Florida market openings, seasonal fairs, and weekend
+        guides. No spam.
+      </p>
+      <NewsletterForm id="article-newsletter" source="article" variant="inline" />
+    </aside>
+
+    {
+      related.length > 0 && (
+        <section class="related-block">
+          <p class="rule-label">More Across Florida</p>
+          <div class="related-grid">
+            {related.map((item) => (
+              <ArticleCard article={item} />
+            ))}
+          </div>
+        </section>
+      )
+    }
+
     <aside class="discovery-block">
       <h2>Keep exploring Florida</h2>
       <p>
@@ -104,3 +143,37 @@ const officialUrl = article.data.official_url.trim();
     </aside>
   </article>
 </BaseLayout>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-copy-link]');
+  const body = document.querySelector('.article-body');
+  const duplicateHeading = [...(body?.querySelectorAll('h2') ?? [])].find(
+    (heading) => heading.textContent?.trim().toLowerCase() === 'if you go',
+  );
+  if (duplicateHeading) {
+    duplicateHeading.removeAttribute('id');
+    let node: Element | null = duplicateHeading;
+    while (node) {
+      const next: Element | null = node.nextElementSibling;
+      if (node !== duplicateHeading && (node.matches('h2') || node.tagName === 'HR')) break;
+      node.setAttribute('hidden', '');
+      node = next;
+    }
+  }
+
+  button?.addEventListener('click', async () => {
+    const url = window.location.href;
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: document.title, url });
+        button.textContent = 'Shared';
+        return;
+      }
+      await navigator.clipboard.writeText(url);
+      button.textContent = 'Link copied';
+    } catch {
+      await navigator.clipboard.writeText(url);
+      button.textContent = 'Link copied';
+    }
+  });
+</script>

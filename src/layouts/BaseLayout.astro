@@ -1,11 +1,11 @@
 ---
+import '@fontsource-variable/fraunces';
 import '@fontsource-variable/newsreader';
 import '@fontsource-variable/source-serif-4';
 import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
 import SeoHead from '../components/SeoHead.astro';
 import Masthead from '../components/Masthead.astro';
-import CategoryNav from '../components/CategoryNav.astro';
 import Footer from '../components/Footer.astro';
 
 interface Props {
@@ -16,6 +16,7 @@ interface Props {
   publishedDate?: Date;
   modifiedDate?: Date;
   currentCategory?: string;
+  showMasthead?: boolean;
 }
 
 const {
@@ -26,6 +27,7 @@ const {
   publishedDate,
   modifiedDate,
   currentCategory,
+  showMasthead = false,
 } = Astro.props;
 ---
 
@@ -44,8 +46,7 @@ const {
   </head>
   <body>
     <a class="skip-link" href="#content">Skip to content</a>
-    <Masthead />
-    <CategoryNav currentSlug={currentCategory} />
+    <Masthead currentCategory={currentCategory} showMasthead={showMasthead} />
     <main id="content" class="page-main wrap">
       <slot />
     </main>
@@ -58,5 +59,87 @@ const {
       style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none;"
       aria-hidden="true"
     />
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('[data-nav-toggle]');
+      const mobileNav = document.querySelector<HTMLElement>('[data-mobile-nav]');
+
+      toggle?.addEventListener('click', () => {
+        const open = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!open));
+        if (mobileNav) mobileNav.hidden = open;
+      });
+
+      const forms = document.querySelectorAll<HTMLFormElement>('[data-newsletter-form]');
+
+      for (const form of forms) {
+        const status = form.querySelector<HTMLElement>('[data-newsletter-status]');
+        const submit = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+
+        form.addEventListener('submit', async (event) => {
+          event.preventDefault();
+          if (!status || !submit) return;
+
+          const data = new FormData(form);
+          const email = String(data.get('email') ?? '').trim();
+          status.dataset.state = '';
+          status.textContent = '';
+
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            status.dataset.state = 'error';
+            status.textContent = 'Enter a valid email address.';
+            return;
+          }
+
+          submit.disabled = true;
+          submit.dataset.loading = 'true';
+          status.dataset.state = 'loading';
+          status.textContent = 'Saving your place on the monthly list…';
+
+          try {
+            const response = await fetch('/api/newsletter', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+              body: JSON.stringify({
+                email,
+                region: String(data.get('region') ?? 'All Florida'),
+                source: String(data.get('source') ?? 'newsroom'),
+                company: String(data.get('company') ?? ''),
+                website: String(data.get('website') ?? ''),
+              }),
+            });
+
+            const payload = (await response.json()) as {
+              ok?: boolean;
+              alreadySubscribed?: boolean;
+              message?: string;
+              error?: string;
+            };
+
+            if (!response.ok || !payload.ok) {
+              status.dataset.state = 'error';
+              status.textContent =
+                payload.error || 'The newsroom could not save that signup. Please try again.';
+              return;
+            }
+
+            status.dataset.state = payload.alreadySubscribed ? 'repeat' : 'success';
+            status.textContent =
+              payload.message ||
+              'You are on the monthly list. Watch for the next Florida Market Dispatch.';
+            if (!payload.alreadySubscribed) {
+              const emailInput = form.querySelector<HTMLInputElement>('input[name="email"]');
+              if (emailInput) emailInput.value = '';
+            }
+          } catch {
+            status.dataset.state = 'error';
+            status.textContent =
+              'The newsroom could not reach the signup desk. Please try again in a moment.';
+          } finally {
+            submit.disabled = false;
+            submit.dataset.loading = 'false';
+          }
+        });
+      }
+    </script>
   </body>
 </html>
