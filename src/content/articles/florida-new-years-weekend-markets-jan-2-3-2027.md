@@ -14,7 +14,7 @@ author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Friday, Jan. 1 through Sunday, Jan. 3, 2027."
   hours: "Friday markets open as early as 9:00 AM (Dunedin, Windermere) and run into the evening (Eustis 6:00–9:00 PM; DeLand 6:00–9:00 PM). Saturday markets begin as early as 7:00 AM (New Smyrna Beach, Sarasota) and run into the afternoon. Sunday markets generally run 9:00 AM–4:00 PM, with two-day art fairs in St. Pete Beach and Naples open 10:00 AM–5:00 PM."
-  address: "Statewide — 58 verified New Year's weekend market and festival listings across seven Florida regions, from Pensacola to Palmetto Bay. Check each market's linked official page below for exact street coordinates."
+  address: "Statewide — 59 active New Year's weekend market-day listings across 55 unique Florida markets and festivals (plus an explicit Saturday no-market notice for Lake Wales) across seven regions, from Pensacola to Palmetto Bay. Check each market's linked official page below for exact street coordinates."
   admission: "Most municipal farmers markets and street parties (including Eustis First Friday) offer free admission; check individual event pages for ticketed or specialty festivals."
   parking: "Municipal lots, downtown garages, and park lots fill fastest between 9:30 AM and 11:30 AM on Saturday and Sunday. Arrive early at high-volume stops like Riverside Arts Market, St. Pete Saturday Morning Market, Winter Garden, and West Palm Beach."
   website: "See each market's linked official source in the regional ledger below."
@@ -49,7 +49,7 @@ On the first cool morning of January in Florida, the giveaway that a town is bac
 
 Holiday weeks are notoriously tricky for Florida market shoppers. A city calendar can list a weekly market as open while the organizer's own page announces a holiday break, and a Saturday closure on Dec. 26 leaves regulars guessing whether the tents return on Jan. 2 or stay packed until the following week.
 
-To keep locals and winter visitors from driving across town to an empty parking lot, EDSS Florida audited every single market in our statewide directory for Friday, Jan. 1 through Sunday, Jan. 3, 2027. Below is the complete, region-by-region ledger—covering all 58 verified New Year's weekend market and festival listings, separating date-specific confirmations from regular-schedule listings whose holiday status remains unconfirmed, and noting the monthly and midweek markets that sit this weekend out.
+To keep locals and winter visitors from driving across town to an empty parking lot, EDSS Florida audited every single market in our statewide directory for Friday, Jan. 1 through Sunday, Jan. 3, 2027. Below is the complete, region-by-region ledger—covering all 59 active New Year's weekend market-day listings across 55 unique Florida markets and festivals (7 Friday, 34 Saturday, and 18 Sunday, plus an explicit Saturday no-market notice for Lake Wales, for 60 regional entries total), separating date-specific confirmations from regular-schedule listings whose holiday status remains unconfirmed, and noting the monthly and midweek markets that sit this weekend out.
 
 ---
 
@@ -187,7 +187,10 @@ So you do not wonder whether a favorite neighborhood market was overlooked, thes
 ### Monthly (2nd, 3rd, or 4th Weekend) Markets
 - **Lake Wales Main Street Farmers Market (Lake Wales)** — 2nd & 4th Saturdays; next markets **Jan. 9** and **Jan. 23, 2027**.
 - **Soldier City Market (St. Cloud)** — 2nd & 4th Saturdays; next market **Jan. 9, 2027**.
-- **Lakeside Village Farmers Market (Lakeland)** — 2nd Sundays; next market **Jan. 10, 2027**.
+- **Lakeside Village Makers Market (Lakeland)** — Monthly Sunday market (most recently held Sun., Dec. 27, 2026; not scheduled for Jan. 1–3).
+- **Seminole Heights Sunday Market (Tampa)** — 2nd Sundays; next market **Jan. 10, 2027**.
+- **Sunday Market at Westshore Marina District (Tampa)** — 4th Sundays (Jan. 3 is the 1st Sunday; not scheduled for Jan. 1–3).
+- **Sunshine Market at Midtown Tampa (Tampa)** — 4th Saturdays; next listed **Jan. 23, 2027**.
 
 ### Midweek-Only Markets
 - **Audubon Park Community Market (Orlando)** — Mondays.
