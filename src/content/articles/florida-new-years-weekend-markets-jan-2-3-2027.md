@@ -9,7 +9,7 @@ county: "Marion, Orange, Alachua, Duval, Polk, Miami-Dade, and Seminole counties
 official_url: "https://ocaladowntownmarket.com/"
 featured_image: "/images/florida-new-years-weekend-markets-jan-2-3-2027.jpg"
 featured_image_alt: "Vintage mid-century Florida travel poster illustration of citrus crates, striped farmers market canopies, and coastal palms beside blue water, with no lettering."
-draft: true
+draft: false
 author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Saturday, Jan. 2, 2027, and Sunday, Jan. 3, 2027. Lake Wales Main Street Farmers Market: no market Saturday, Jan. 2; next listed Saturday, Jan. 9, 2027."
