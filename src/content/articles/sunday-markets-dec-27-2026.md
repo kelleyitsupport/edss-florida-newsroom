@@ -9,7 +9,7 @@ county: "Lake, Pinellas, Hillsborough, and Polk counties"
 official_url: "https://www.clermontdowntown.com/events"
 featured_image: "/images/sunday-markets-dec-27-2026.jpg"
 featured_image_alt: "Typographic broadsheet schedule card listing four Florida markets open Sunday, Dec. 27, 2026, with hours and locations, plus a check-before-you-drive note on two Sunday closures."
-draft: true
+draft: false
 author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Sunday, Dec. 27, 2026"
