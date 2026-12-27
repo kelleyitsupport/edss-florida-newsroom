@@ -9,7 +9,7 @@ county: "Statewide Florida"
 official_url: "https://ocaladowntownmarket.com/"
 featured_image: "/images/florida-new-years-weekend-markets-jan-2-3-2027.jpg"
 featured_image_alt: "Vintage mid-century Florida travel poster illustration of citrus crates, striped farmers market canopies, and coastal palms beside blue water, with no lettering."
-draft: true
+draft: false
 author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Friday, Jan. 1 through Sunday, Jan. 3, 2027."
