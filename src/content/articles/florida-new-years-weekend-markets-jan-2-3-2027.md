@@ -195,6 +195,15 @@ So you do not wonder whether a favorite neighborhood market was overlooked, thes
 - **Seminole Heights Sunday Market (Tampa)** — 2nd Sundays; next market **Jan. 10, 2027**.
 - **Sunday Market at Westshore Marina District (Tampa)** — 4th Sundays (Jan. 3 is the 1st Sunday; not scheduled for Jan. 1–3).
 - **Sunshine Market at Midtown Tampa (Tampa)** — 4th Saturdays; next listed **Jan. 23, 2027**.
+- **Carrollwood Market (Tampa)** — 2nd Saturdays; next market **Jan. 9, 2027**.
+- **The Market Marie (Clearwater)** — 2nd Saturdays; next market **Jan. 9, 2027**.
+- **Folly Farm Market (Safety Harbor)** — 2nd Saturdays; next market **Jan. 9, 2027**.
+- **Texas Roadhouse Artisan Market (Trinity/Odessa)** — 2nd Saturdays; next market **Jan. 9, 2027**.
+
+### Other Markets Returning Later in January
+- **Sip, Shop & Stroll Night Market (Largo)** — Next market **Sat., Jan. 9, 2027**, 5:00–9:00 PM.
+- **Green Tomato Farmers Market at Miami Beach Botanical Garden (Miami Beach)** — Next market **Sun., Jan. 10, 2027**, 10:00 AM–2:00 PM.
+- **Newtown Farmers Market (Sarasota)** — Returns **Sat., Jan. 16, 2027** (hours not yet confirmed).
 
 ### Midweek-Only Markets
 - **Audubon Park Community Market (Orlando)** — Mondays.
@@ -202,14 +211,16 @@ So you do not wonder whether a favorite neighborhood market was overlooked, thes
 - **Lady Lake Farmers & Crafts Market (Lady Lake)** — Tuesdays.
 - **Tasty Tuesdays Community Market (New Port Richey)** — Tuesdays.
 - **Ormond Beach Farmers Market (Ormond Beach)** — Thursdays.
+- **Madeira Beach Wednesday Market (Madeira Beach)** — Wednesdays; next market **Jan. 6, 2027**.
+- **Sunset Market at Midtown Tampa (Tampa)** — 1st Thursdays; next market **Jan. 7, 2027**.
 
 ---
 
 > ### If You Go
 > - **Dates:** Friday, Jan. 1 through Sunday, Jan. 3, 2027.
-> - **Check Unconfirmed Stops First:** For markets marked **Regular Schedule — Confirm Holiday Status Before Driving**—especially the Cocoa Village Saturday Art Market (Jan. 2), where the organizer's notice and the village calendar conflict—check the organizer's official page or social feed the morning you go.
+> - **Check Unconfirmed Stops First:** For markets marked **Regular Schedule — Confirm Holiday Status Before Driving**, or the Cocoa Village Saturday Art Market (Jan. 2), which is marked **Unconfirmed — Sources Conflict** because the organizer's notice and the village calendar disagree, check the organizer's official page or social feed the morning you go.
 > - **Cash & Cards:** Most Florida farm stands and makers take cards and tap-to-pay, but small bills still move the line fastest at citrus growers, bakeries, and specialty produce booths.
 > - **Parking & Timing:** Arrive within the first 90 minutes for easier downtown parking and the best selection of winter strawberries, citrus, and baked goods before midday crowds peak.
 > - **Weather & Sun:** January mornings across North and Central Florida can start crisp in the 50s before warming quickly into the 70s—bring a light layer, sunscreen, and reusable insulated bags for perishables.
 
-*Correction (Jan. 1, 2027): An earlier version of this guide listed the Cocoa Village Saturday Art Market as confirmed open Saturday, Jan. 2; organizer Green Circle has since posted that its next market is Jan. 9, while the Historic Cocoa Village calendar still lists Jan. 2, so it is now marked unconfirmed. The earlier version also listed Windermere Farmers Market for Jan. 1 (the town says it is closed and returns Jan. 8) and Palmetto Bay's Jan. 3 hours as 10 AM–4 PM (the Village calendar lists 10 AM–3 PM), marked College Park and Stuart as unconfirmed for Jan. 3 (both are now confirmed), and left out four markets now added: Fresh Market at Wiregrass, Merritt Island Farmers Market at Crisafulli Groves, Largo Sunday Morning Farmers Market, and Parkland Farmers' Market.*
+*Correction (Jan. 1, 2027): An earlier version of this guide listed the Cocoa Village Saturday Art Market as confirmed open Saturday, Jan. 2; organizer Green Circle has since posted that its next market is Jan. 9, while the Historic Cocoa Village calendar still lists Jan. 2, so it is now marked unconfirmed. The earlier version also listed Windermere Farmers Market for Jan. 1 (the town says it is closed and returns Jan. 8) and Palmetto Bay's Jan. 3 hours as 10 AM–4 PM (the Village calendar lists 10 AM–3 PM), marked College Park and Stuart as unconfirmed for Jan. 3 (both are now confirmed), and left out four markets now added: Fresh Market at Wiregrass, Merritt Island Farmers Market at Crisafulli Groves, Largo Sunday Morning Farmers Market, and Parkland Farmers' Market. After a Jan. 1 recheck, Dunedin (Jan. 1), Ybor City (Jan. 2), Clermont (Jan. 3), and Parkland (Jan. 3) are now marked confirmed, and nine newly tracked markets that are not scheduled this weekend were added to the Not Scheduled, Returning Later in January, and Midweek-Only lists.*
