@@ -2,7 +2,7 @@
 title: "Florida's Complete Weekend Market Ledger: Every Open, Second-Saturday,
   and Off-Cycle Stop, Jan. 9–10, 2027"
 subhead: Second-Saturday debuts in Clearwater, Safety Harbor, Largo, and Trinity
-  join Cocoa Village's return and a new Sunday market at Miami Beach Botanical
+  join Cocoa Village's Saturday art market, Dunedin's 30th art festival, and a new Sunday market at Miami Beach Botanical
   Garden in our complete statewide ledger for Jan. 9–10, 2027.
 category: The Florida Market Report
 published_date: 2027-01-01
@@ -26,10 +26,10 @@ if_you_go:
     and run into the evening (Sip, Shop & Stroll Night Market in Largo 5:00–9:00
     PM; Art Aftr Dark at Lake Nona 6:00–10:00 PM). Sunday markets run 9:00
     AM–3:30 PM, with College Park at Great Southern Box Co. and Lakeside Village
-    Makers Market running noon–5:00 PM (Las Olas Art Fair Jan. 9–10 hours
-    UNCONFIRMED).
-  address: Statewide — 53 active Jan. 9–10 weekend market and festival listings
-    (35 Saturday, 17 Sunday, and 1 two-day art fair with unconfirmed hours),
+    Makers Market running noon–5:00 PM. The Downtown Dunedin Art Festival runs
+    10:00 AM–5:00 PM both days (Las Olas Art Fair Jan. 9–10 hours UNCONFIRMED).
+  address: Statewide — 54 active Jan. 9–10 weekend market and festival listings
+    (35 Saturday, 17 Sunday, and 2 two-day art festivals in Dunedin and Fort Lauderdale),
     plus 11 midweek listings (Jan. 4–8) and 11 explicit off-cycle NO MARKET
     notices, accounting for 78/78 Florida Source Directory entries across seven
     regions. Check each market's linked official page below for exact street
@@ -68,6 +68,8 @@ sources:
     url: https://saturdaymorningmarket.com/events/
   - label: Village of Palmetto Bay Calendar (Sun., Jan. 10, 2027, 10 AM–3 PM)
     url: https://www.palmettobay-fl.gov/Calendar.aspx?view=list&month=1&year=2027
+  - label: "City of Dunedin: Arts & Craft Festival (Jan. 9–10, 2027)"
+    url: "https://www.dunedin.gov/Events-directory/2027-Events-Meetings/2027-Special-Events/Arts-Craft-Festival"
   - label: "Las Olas Boulevard Association: Las Olas Art Fair (Jan. 9–10, hours
       UNCONFIRMED)"
     url: https://www.lasolasboulevard.com/community/artfair
@@ -75,9 +77,9 @@ sources:
 
 By the second Saturday of January, the holiday pause is over and Florida's outdoor markets settle into their deepest winter stride. Along Clearwater's Coachman Park, canvas tents snap open to a salty Gulf breeze while growers unload crates of ruby grapefruit and early Plant City strawberries; three hours south, morning light filters through royal palms at Miami Beach Botanical Garden as farm tables fill with heirloom tomatoes, fresh-cut herbs, and crusty loaves.
 
-Second-weekend schedules bring one of the biggest lineups of the month—and one of the easiest traps for casual drivers. Monthly favorites like Tampa's Carrollwood Market, Clearwater's The Market Marie, Safety Harbor's Folly Farm Market, Lake Wales Main Street Farmers Market, St. Cloud's Soldier City Market, and Seminole Heights Sunday Market all rotate onto the calendar, while Cocoa Village's Saturday Art Market returns after its Jan. 2 break. At the same time, eleven first-and-third-weekend staples—including Wiregrass, Oviedo, Inverness, Hyde Park Village, Largo Sunday Morning, and Parkland—sit this weekend out.
+Second-weekend schedules bring one of the biggest lineups of the month—and one of the easiest traps for casual drivers. Monthly favorites like Tampa's Carrollwood Market, Clearwater's The Market Marie, Safety Harbor's Folly Farm Market, Lake Wales Main Street Farmers Market, St. Cloud's Soldier City Market, and Seminole Heights Sunday Market all rotate onto the calendar, while Cocoa Village's Saturday Art Market is confirmed for Jan. 9 and Dunedin's Main Street fills with its 30th annual art festival. At the same time, eleven off-cycle markets that run on other weekends—including Wiregrass, Oviedo, Inverness, Hyde Park Village, Largo Sunday Morning, and Parkland—sit this weekend out.
 
-To keep locals and winter visitors from driving to an empty park or missing a newly added neighborhood stop, EDSS Florida audited every entry in our statewide directory for Saturday, Jan. 9 and Sunday, Jan. 10, 2027 (all records verified Jan. 1, 2027). Below is the complete, region-by-region ledger: **53 active weekend market and festival listings** (35 on Saturday—16 date-specific, 5 season-rule, 14 regular-schedule; 17 on Sunday—7 date-specific, 5 season-rule, 5 regular-schedule; plus 1 two-day Fort Lauderdale art fair with unconfirmed hours), followed by **11 verified midweek listings for Mon., Jan. 4 through Fri., Jan. 8** and **11 explicit off-cycle NO MARKET notices**, accounting for **78 of 78 entries** in our Florida Source Directory.
+To keep locals and winter visitors from driving to an empty park or missing a newly added neighborhood stop, EDSS Florida audited every entry in our statewide directory for Saturday, Jan. 9 and Sunday, Jan. 10, 2027 (all records verified Jan. 1, 2027). Below is the complete, region-by-region ledger: **54 active weekend market and festival listings** (35 on Saturday—16 date-specific, 5 season-rule, 14 regular-schedule; 17 on Sunday—7 date-specific, 5 season-rule, 5 regular-schedule; plus 2 two-day art festivals, the Downtown Dunedin Art Festival and Fort Lauderdale's Las Olas Art Fair, whose hours are unconfirmed), followed by **11 verified midweek listings for Mon., Jan. 4 through Fri., Jan. 8** and **11 explicit off-cycle NO MARKET notices**, accounting for **78 of 78 entries** in our Florida Source Directory.
 
 ---
 
@@ -85,7 +87,8 @@ To keep locals and winter visitors from driving to an empty park or missing a ne
 
 - **Tampa Bay's Second-Saturday Surge:** Four newly logged Tampa Bay stops join the Jan. 9 lineup—**The Market Marie** at Clearwater's Coachman Park (10:00 AM–2:00 PM), **Folly Farm Market** at Safety Harbor's Folly Farm Nature Preserve (9:00 AM–12:00 PM), **Texas Roadhouse Artisan Market** in Odessa/Trinity (10:00 AM–2:00 PM), and Largo's evening **Sip, Shop & Stroll Night Market** at Horizon West Bay (5:00 PM–9:00 PM)—alongside second-Saturday regular **Carrollwood Market** and Sunday's **Seminole Heights Sunday Market**.
 - **Miami Beach's Botanical Sunday:** South Florida adds the **Green Tomato Farmers Market** at Miami Beach Botanical Garden on Sunday, Jan. 10 (10:00 AM–2:00 PM), confirmed date-specific on the garden's official calendar.
-- **Cocoa Village Returns:** After skipping Jan. 2, organizer Green Circle and the City of Cocoa calendar both confirm the **Saturday Art Market at Myrt Tharpe Square** returns Saturday, Jan. 9 (11:00 AM–5:00 PM).
+- **Cocoa Village Art Market:** Organizer Green Circle and the City of Cocoa calendar both list the **Saturday Art Market at Myrt Tharpe Square** for Saturday, Jan. 9 (11:00 AM–5:00 PM).
+- **Dunedin's 30th Art Festival:** The **Downtown Dunedin Art Festival** marks its 30th year on Main Street Saturday and Sunday, Jan. 9–10 (10:00 AM–5:00 PM both days, free), confirmed on the City of Dunedin's event page.
 - **Midweek Highlights (Jan. 4–8):** Pinellas County's **Madeira Beach Wednesday Market** runs Jan. 6 (10:00 AM–2:00 PM, confirmed date-specific), **Lady Lake Farmers & Crafts Market** is confirmed for Tuesday, Jan. 5, and **Sunset Market at Midtown Tampa** brings its first-Thursday evening crowd on Jan. 7 (6:00 PM–10:00 PM).
 
 ---
@@ -174,6 +177,10 @@ To keep locals and winter visitors from driving to an empty park or missing a ne
 - **Safety Harbor's Market on Main** — **Sun., Jan. 10** | **10:00 AM–3:00 PM** | **Confirmed Open (Date-Specific)** — Marketspread lists Sun Jan 10. *Location:* John Wilson Park and Gazebo, 401 Main St., Safety Harbor, FL 34695. | [Marketspread](https://marketspread.com/market/16051/safety-harbor-market-on-main/)
 - **Kenwood Sunday Market in St. Pete** — **Sun., Jan. 10** | **10:00 AM–2:00 PM** | **Confirmed Open (Season/Holiday Rule)** — weekly each Sunday; closed only in September. *Location:* St. Petersburg High School, 2501 5th Avenue North, St. Petersburg, FL 33713. | [Tampa Bay Markets](https://www.tampabaymarkets.com/sunday-market-st-pete)
 - **Seminole Heights Sunday Market (Tampa)** — **Sun., Jan. 10** | **10:00 AM–2:00 PM** | **Confirmed Open (Season/Holiday Rule)** — second Sunday of each month, year-round. *Location:* American Legion Post 111, 6918 N Florida Ave, Tampa, FL 33604. | [Tampa Bay Markets](https://www.tampabaymarkets.com/seminole-heights-sunday-market)
+
+### Two-Day Art Festival (Sat., Jan. 9 – Sun., Jan. 10)
+
+- **Downtown Dunedin Art Festival (Dunedin)** — **Sat.–Sun., Jan. 9–10** | **10:00 AM–5:00 PM both days** | **Confirmed Open (Date-Specific)** — City of Dunedin lists Jan. 9 and Jan. 10, 2027, 10 AM–5 PM; free admission; presented by American Craft Endeavors; 30th anniversary edition with a craft marketplace. *Location:* Main Street & Douglas Ave, Downtown Dunedin, FL 34698. | [City of Dunedin](https://www.dunedin.gov/Events-directory/2027-Events-Meetings/2027-Special-Events/Arts-Craft-Festival) | [ArtFestival.com](https://www.artfestival.com/festivals/downtown-dunedin-art-festival/artist)
 
 ---
 
