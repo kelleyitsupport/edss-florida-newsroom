@@ -3,7 +3,7 @@ title: "Florida's Complete New Year's Weekend Market Ledger: Every Open, Reopeni
 subhead: "From New Year's Day street markets in Dunedin and Eustis to Saturday reopenings in Ocala and Winter Haven and Sunday returns in Safety Harbor, Maitland, and Palmetto Bay, here is every verified market across Florida for the first weekend of 2027."
 category: "The Florida Market Report"
 published_date: "2026-12-27"
-last_verified: "2026-12-27"
+last_verified: "2027-01-01"
 city: "Statewide (Pensacola, Jacksonville, St. Augustine, Orlando, Ocala, Tampa, St. Petersburg, Sarasota, Cocoa Village, Fort Myers, Naples, West Palm Beach, and Miami)"
 county: "Statewide Florida"
 official_url: "https://ocaladowntownmarket.com/"
@@ -13,8 +13,8 @@ draft: false
 author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Friday, Jan. 1 through Sunday, Jan. 3, 2027."
-  hours: "Friday markets open as early as 9:00 AM (Dunedin, Windermere) and run into the evening (Eustis 6:00–9:00 PM; DeLand 6:00–9:00 PM). Saturday markets begin as early as 7:00 AM (New Smyrna Beach, Sarasota) and run into the afternoon. Sunday markets generally run 9:00 AM–4:00 PM, with two-day art fairs in St. Pete Beach and Naples open 10:00 AM–5:00 PM."
-  address: "Statewide — 59 active New Year's weekend market-day listings across 55 unique Florida markets and festivals (plus an explicit Saturday no-market notice for Lake Wales) across seven regions, from Pensacola to Palmetto Bay. Check each market's linked official page below for exact street coordinates."
+  hours: "Friday markets open as early as 9:00 AM (Dunedin, Windermere) and run into the evening (Eustis 6:00–9:00 PM; DeLand 6:00–9:00 PM). Saturday markets begin as early as 7:00 AM (New Smyrna Beach, Sarasota) and run into the afternoon. Sunday markets generally run 9:00 AM–3:30 PM, with two-day art fairs in St. Pete Beach and Naples open 10:00 AM–5:00 PM."
+  address: "Statewide — 58 active New Year's weekend market-day listings across 54 unique Florida markets and festivals (plus explicit Saturday no-market notices for Lake Wales and the Cocoa Village Saturday Art Market) across seven regions, from Pensacola to Palmetto Bay. Check each market's linked official page below for exact street coordinates."
   admission: "Most municipal farmers markets and street parties (including Eustis First Friday) offer free admission; check individual event pages for ticketed or specialty festivals."
   parking: "Municipal lots, downtown garages, and park lots fill fastest between 9:30 AM and 11:30 AM on Saturday and Sunday. Arrive early at high-volume stops like Riverside Arts Market, St. Pete Saturday Morning Market, Winter Garden, and West Palm Beach."
   website: "See each market's linked official source in the regional ledger below."
@@ -49,7 +49,7 @@ On the first cool morning of January in Florida, the giveaway that a town is bac
 
 Holiday weeks are notoriously tricky for Florida market shoppers. A city calendar can list a weekly market as open while the organizer's own page announces a holiday break, and a Saturday closure on Dec. 26 leaves regulars guessing whether the tents return on Jan. 2 or stay packed until the following week.
 
-To keep locals and winter visitors from driving across town to an empty parking lot, EDSS Florida audited every single market in our statewide directory for Friday, Jan. 1 through Sunday, Jan. 3, 2027. Below is the complete, region-by-region ledger—covering all 59 active New Year's weekend market-day listings across 55 unique Florida markets and festivals (7 Friday, 34 Saturday, and 18 Sunday, plus an explicit Saturday no-market notice for Lake Wales, for 60 regional entries total), separating date-specific confirmations from regular-schedule listings whose holiday status remains unconfirmed, and noting the monthly and midweek markets that sit this weekend out.
+To keep locals and winter visitors from driving across town to an empty parking lot, EDSS Florida audited every single market in our statewide directory for Friday, Jan. 1 through Sunday, Jan. 3, 2027. Below is the complete, region-by-region ledger—covering all 58 active New Year's weekend market-day listings across 54 unique Florida markets and festivals (7 Friday, 33 Saturday, and 18 Sunday, plus explicit Saturday no-market notices for Lake Wales and the Cocoa Village Saturday Art Market, for 60 regional entries total), separating date-specific confirmations from regular-schedule listings whose holiday status remains unconfirmed, and noting the monthly and midweek markets that sit this weekend out.
 
 ---
 
@@ -149,7 +149,7 @@ To keep locals and winter visitors from driving across town to an empty parking 
 
 *Cocoa Village, Melbourne / Eau Gallie, Vero Beach, and Stuart*
 
-- **Saturday Art Market at Myrt Tharpe Square (Cocoa Village)** — **Sat., Jan. 2** | **11:00 AM–5:00 PM** | **Confirmed Open (Date-Specific)** | [Green Circle Art](https://greencircleart.com/cocoaartmarkets)
+- **NO MARKET — Saturday Art Market at Myrt Tharpe Square (Cocoa Village)** — **Sat., Jan. 2** | **Not Running Jan. 2** — Organizer Green Circle posted on Dec. 30 that its next market is **Saturday, Jan. 9, 2027**. | [Green Circle on Facebook](https://www.facebook.com/greencirclecocoavillage) | [Green Circle Art](https://greencircleart.com/cocoaartmarkets)
 - **Space Coast / Eau Gallie Farmers Market (Melbourne)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
 - **Vero Beach Farmers Market (Vero Beach)** — **Sat., Jan. 2** | **8:00 AM–12:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
 - **Stuart Market on Main (Stuart)** — **Sun., Jan. 3** | **Hours UNCONFIRMED** | **Regular Schedule — Confirm Holiday Status Before Driving**
@@ -174,7 +174,7 @@ To keep locals and winter visitors from driving across town to an empty parking 
 - **West Palm Beach GreenMarket (West Palm Beach)** — **Sat., Jan. 2** | **8:30 AM–1:30 PM** | **Confirmed Open (Date-Specific)** | [City of West Palm Beach](https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING)
 - **Delray Beach GreenMarket (Delray Beach)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Confirmed Open (Season/Holiday Rule)** | [Delray Beach CRA](https://delraycra.org/green-market/)
 - **Legion Park Farmers Market (Miami)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
-- **Palmetto Bay Artisan & Farmer's Market (Palmetto Bay)** — **Sun., Jan. 3** | **10:00 AM–4:00 PM** | **Confirmed Open (Date-Specific)** — Reopening after its Dec. 27 holiday closure. | [Village of Palmetto Bay Calendar](https://www.palmettobay-fl.gov/Calendar.aspx?EID=6061)
+- **Palmetto Bay Artisan & Farmer's Market (Palmetto Bay)** — **Sun., Jan. 3** | **10:00 AM–3:00 PM** | **Confirmed Open (Date-Specific)** — Reopening after its Dec. 27 holiday closure. | [Village of Palmetto Bay Calendar](https://www.palmettobay-fl.gov/Calendar.aspx?EID=6061)
 - **Vizcaya Village Farmers Market (Miami)** — **Sun., Jan. 3** | **9:30 AM–3:30 PM** | **Confirmed Open (Date-Specific)** | [Vizcaya Museum & Gardens](https://vizcaya.org/mec-category/village/)
 - **Boca Green Market (Boca Raton)** — **Sun., Jan. 3** | **9:00 AM–1:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
 
@@ -207,3 +207,5 @@ So you do not wonder whether a favorite neighborhood market was overlooked, thes
 > - **Cash & Cards:** Most Florida farm stands and makers take cards and tap-to-pay, but small bills still move the line fastest at citrus growers, bakeries, and specialty produce booths.
 > - **Parking & Timing:** Arrive within the first 90 minutes for easier downtown parking and the best selection of winter strawberries, citrus, and baked goods before midday crowds peak.
 > - **Weather & Sun:** January mornings across North and Central Florida can start crisp in the 50s before warming quickly into the 70s—bring a light layer, sunscreen, and reusable insulated bags for perishables.
+
+*Correction (Jan. 1, 2027): An earlier version of this guide listed the Cocoa Village Saturday Art Market as open Saturday, Jan. 2; organizer Green Circle has since posted that its next market is Jan. 9. It also listed Palmetto Bay's Jan. 3 hours as 10 AM–4 PM; the Village of Palmetto Bay calendar lists 10 AM–3 PM.*
