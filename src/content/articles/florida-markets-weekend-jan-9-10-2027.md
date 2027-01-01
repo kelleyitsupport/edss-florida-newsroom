@@ -17,7 +17,7 @@ featured_image_alt: Playful flip-book style editorial illustration of a sunny
   Florida second-Saturday farmers market morning along a palm-lined brick
   promenade with striped canopies, crates of oranges and grapefruits,
   strawberries, and steaming coffee cups, with no text.
-draft: true
+draft: false
 author: EDSS Florida Newsroom
 if_you_go:
   dates: Saturday, Jan. 9 through Sunday, Jan. 10, 2027 (plus an 11-listing
