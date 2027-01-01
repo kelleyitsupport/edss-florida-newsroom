@@ -3,7 +3,7 @@ title: "Florida's Complete New Year's Weekend Market Ledger: Every Open, Reopeni
 subhead: "From New Year's Day street markets in Dunedin and Eustis to Saturday reopenings in Ocala and Winter Haven and Sunday returns in Safety Harbor, Maitland, and Palmetto Bay, here is every verified market across Florida for the first weekend of 2027."
 category: "The Florida Market Report"
 published_date: "2026-12-27"
-last_verified: "2026-12-27"
+last_verified: "2027-01-01"
 city: "Statewide (Pensacola, Jacksonville, St. Augustine, Orlando, Ocala, Tampa, St. Petersburg, Sarasota, Cocoa Village, Fort Myers, Naples, West Palm Beach, and Miami)"
 county: "Statewide Florida"
 official_url: "https://ocaladowntownmarket.com/"
@@ -13,8 +13,8 @@ draft: false
 author: "EDSS Florida Newsroom"
 if_you_go:
   dates: "Friday, Jan. 1 through Sunday, Jan. 3, 2027."
-  hours: "Friday markets open as early as 9:00 AM (Dunedin, Windermere) and run into the evening (Eustis 6:00–9:00 PM; DeLand 6:00–9:00 PM). Saturday markets begin as early as 7:00 AM (New Smyrna Beach, Sarasota) and run into the afternoon. Sunday markets generally run 9:00 AM–4:00 PM, with two-day art fairs in St. Pete Beach and Naples open 10:00 AM–5:00 PM."
-  address: "Statewide — 59 active New Year's weekend market-day listings across 55 unique Florida markets and festivals (plus an explicit Saturday no-market notice for Lake Wales) across seven regions, from Pensacola to Palmetto Bay. Check each market's linked official page below for exact street coordinates."
+  hours: "Friday markets open as early as 9:00 AM (Dunedin) and run into the evening (Eustis 6:00–9:00 PM; DeLand 6:00–9:00 PM). Saturday markets begin as early as 7:00 AM (New Smyrna Beach, Sarasota) and run into the afternoon. Sunday markets generally run 9:00 AM–3:30 PM, with College Park at Great Southern Box Co. open noon–5:00 PM and two-day art fairs in St. Pete Beach and Naples open 10:00 AM–5:00 PM."
+  address: "Statewide — 62 active New Year's weekend market-day listings across 58 unique Florida markets and festivals (plus explicit no-market notices for Windermere on Friday and Lake Wales on Saturday) across seven regions, from Pensacola to Palmetto Bay. Check each market's linked official page below for exact street coordinates."
   admission: "Most municipal farmers markets and street parties (including Eustis First Friday) offer free admission; check individual event pages for ticketed or specialty festivals."
   parking: "Municipal lots, downtown garages, and park lots fill fastest between 9:30 AM and 11:30 AM on Saturday and Sunday. Arrive early at high-volume stops like Riverside Arts Market, St. Pete Saturday Morning Market, Winter Garden, and West Palm Beach."
   website: "See each market's linked official source in the regional ledger below."
@@ -38,7 +38,7 @@ sources:
   - label: "City of Maitland calendar (Sun., Jan. 3 reopening)"
     url: "https://www.maitlandfl.gov/calendar.aspx?month=1&year=2027&view=list"
   - label: "Village of Palmetto Bay calendar (Sun., Jan. 3 reopening)"
-    url: "https://www.palmettobay-fl.gov/Calendar.aspx?EID=6061"
+    url: "https://www.palmettobay-fl.gov/Calendar.aspx?EID=7141&month=1&year=2027&day=3&calType=0"
   - label: "Naples Art Institute: 31st Annual Naples New Year's Art Fair (Jan. 2–3)"
     url: "https://www.naplesart.org/new-years-art-fair"
   - label: "SIK Promotions: Corey Area Winter Art & Craft Festival (Jan. 2–3)"
@@ -49,7 +49,7 @@ On the first cool morning of January in Florida, the giveaway that a town is bac
 
 Holiday weeks are notoriously tricky for Florida market shoppers. A city calendar can list a weekly market as open while the organizer's own page announces a holiday break, and a Saturday closure on Dec. 26 leaves regulars guessing whether the tents return on Jan. 2 or stay packed until the following week.
 
-To keep locals and winter visitors from driving across town to an empty parking lot, EDSS Florida audited every single market in our statewide directory for Friday, Jan. 1 through Sunday, Jan. 3, 2027. Below is the complete, region-by-region ledger—covering all 59 active New Year's weekend market-day listings across 55 unique Florida markets and festivals (7 Friday, 34 Saturday, and 18 Sunday, plus an explicit Saturday no-market notice for Lake Wales, for 60 regional entries total), separating date-specific confirmations from regular-schedule listings whose holiday status remains unconfirmed, and noting the monthly and midweek markets that sit this weekend out.
+To keep locals and winter visitors from driving across town to an empty parking lot, EDSS Florida audited every single market in our statewide directory for Friday, Jan. 1 through Sunday, Jan. 3, 2027. Below is the complete, region-by-region ledger—covering all 62 active New Year's weekend market-day listings across 58 unique Florida markets and festivals (6 Friday, 36 Saturday, and 20 Sunday, plus explicit no-market notices for Windermere on Friday and Lake Wales on Saturday, for 64 regional entries total), separating date-specific confirmations from regular-schedule listings whose holiday status remains unconfirmed, and noting the monthly and midweek markets that sit this weekend out.
 
 ---
 
@@ -91,7 +91,7 @@ To keep locals and winter visitors from driving across town to an empty parking 
 - **Art Aftr Dark at Lake Nona Town Center (Orlando)** — **Fri., Jan. 1** | **6:00 PM–10:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving** | [Lake Nona Events](https://lakenona.com/events/art-after-dark/)
 - **Artisan Alley Farmers Market (DeLand)** — **Fri., Jan. 1** | **6:00 PM–9:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving** | [Artisan Alley DeLand](https://www.artisanalleydeland.com/farmer-s-market)
 - **Kissimmee Valley Farmers Market (Kissimmee)** — **Fri., Jan. 1** | **Typically 4:00 PM–9:00 PM (1st & 3rd Fridays)** | **Regular Schedule — Confirm Holiday Status Before Driving** | [Experience Kissimmee](https://www.experiencekissimmee.com/article/enjoy-local-market-day-downtown-kissimmee)
-- **Windermere Farmers Market (Windermere)** — **Fri., Jan. 1** | **9:00 AM–1:30 PM** | **Regular Schedule — Confirm Holiday Status Before Driving** — Note: a secondary Windermere Neighbors calendar lists a holiday break until Jan. 8; confirm before driving. | [Town of Windermere](https://town.windermere.fl.us/page/farmers-market)
+- **NO MARKET — Windermere Farmers Market (Windermere)** — **Fri., Jan. 1** | **Closed Jan. 1** — The Town of Windermere posted that the market is closed on New Year's Day and returns **Friday, Jan. 8, 2027**. | [Town of Windermere Live Feed](https://town.windermere.fl.us/live-feed/)
 
 ### Saturday, Jan. 2
 - **Longwood Farmers Market (Longwood)** — **Sat., Jan. 2** | **9:00 AM–1:30 PM** | **Confirmed Open (Date-Specific)** | [City of Longwood](https://www.longwoodfl.org/290/Events)
@@ -112,8 +112,8 @@ To keep locals and winter visitors from driving across town to an empty parking 
 - **Celebration Farmers Market (Celebration)** — **Sun., Jan. 3** | **10:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** | [Official Site](https://www.celebrationfarmersmarket.com/)
 - **Maitland Farmer's Market (Maitland)** — **Sun., Jan. 3** | **9:00 AM–1:00 PM** | **Confirmed Open (Date-Specific)** — Reopening after its Dec. 27 holiday closure. | [City of Maitland Calendar](https://www.maitlandfl.gov/calendar.aspx)
 - **Winter Springs Farmers Market at Trotwood Park (Winter Springs)** — **Sun., Jan. 3** | **9:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** | [City of Winter Springs Calendar](https://winterspringsfl.org/Calendar.aspx?EID=758&month=1&year=2027&day=3&calType=0)
-- **Clermont Farmers Market (Clermont)** — **Sun., Jan. 3** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
-- **College Park Farmers Market at Great Southern Box Co. (Orlando)** — **Sun., Jan. 3** | **Hours UNCONFIRMED** | **Regular Schedule — Confirm Holiday Status Before Driving**
+- **Clermont Farmers Market (Clermont)** — **Sun., Jan. 3** | **9:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** — Listed on the Clermont Main Street calendar for Jan. 3.
+- **College Park Farmers Market at Great Southern Box Co. (Orlando)** — **Sun., Jan. 3** | **12:00 PM–5:00 PM** | **Confirmed Open (Date-Specific)** | [Great Southern Box Co.](https://www.greatsouthernboxco.com/)
 - **Mount Dora Village Market (Mount Dora)** — **Sun., Jan. 3** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
 - **Orlando Farmers Market at Lake Eola (Orlando)** — **Sun., Jan. 3** | **10:00 AM–3:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
 
@@ -121,10 +121,10 @@ To keep locals and winter visitors from driving across town to an empty parking 
 
 ## 4. Tampa Bay & Gulf Coast
 
-*Tampa, St. Petersburg, St. Pete Beach, Dunedin, Safety Harbor, Dade City, Trinity, Sarasota, and Venice*
+*Tampa, St. Petersburg, St. Pete Beach, Dunedin, Safety Harbor, Largo, Dade City, Wesley Chapel, Trinity, Sarasota, and Venice*
 
 ### Friday, Jan. 1 (New Year's Day)
-- **Dunedin Downtown Market (Dunedin)** — **Fri., Jan. 1** | **9:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** | [City of Dunedin](https://www.dunedin.gov/Events-directory/2027-Events-Meetings/2027-Special-Events/Downtown-Market-Nov-June-2027)
+- **Dunedin Downtown Market (Dunedin)** — **Fri., Jan. 1** | **9:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** — Confirmed by the market's own post and the City of Dunedin events list. | [City of Dunedin](https://www.dunedin.gov/Events-directory/2027-Events-Meetings/2027-Special-Events/Downtown-Market-Nov-June-2027)
 
 ### Saturday, Jan. 2
 - **Corey Area Winter Art & Craft Festival — Day 1 (St. Pete Beach)** — **Sat., Jan. 2** | **10:00 AM–5:00 PM** | **Confirmed Open (Date-Specific)** | [SIK Promotions](https://www.sikpromotions.com/applicants/winter/corey-area-art-and-craft-festival-january)
@@ -133,8 +133,9 @@ To keep locals and winter visitors from driving across town to an empty parking 
 - **St. Pete Saturday Morning Market (St. Petersburg)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** | [Official Events Page](https://saturdaymorningmarket.com/events/)
 - **Trinity Farmers Market (Trinity)** — **Sat., Jan. 2** | **9:00 AM–1:00 PM (Marketspread) / 9:00 AM–2:00 PM (Market Site)** | **Confirmed Open (Date-Specific)** — Marketspread lists 37 vendors for Jan. 2; note the one-hour closing-time discrepancy between Marketspread and the market site. | [Marketspread Event Page](https://marketspread.com/market/29425/trinity-farmers-market/events/91455/)
 - **Venice Florida Farmers Market (Venice)** — **Sat., Jan. 2** | **8:00 AM–1:00 PM** | **Confirmed Open (Date-Specific)** | [Marketspread](https://marketspread.com/market/36708/venice-florida-farmers-market/)
+- **Fresh Market at Wiregrass (Wesley Chapel)** — **Sat., Jan. 2** | **10:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)**
 - **Sarasota Farmers Market (Sarasota)** — **Sat., Jan. 2** | **7:00 AM–1:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
-- **Ybor City Saturday Market (Tampa)** — **Sat., Jan. 2** | **9:00 AM–3:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving** — Note: the Dec. 26 market was cancelled and no Jan. 2 notice was posted as of Dec. 27; confirm before going.
+- **Ybor City Saturday Market (Tampa)** — **Sat., Jan. 2** | **9:00 AM–3:00 PM** | **Confirmed Open (Date-Specific)** — Confirmed by the organizer after the Dec. 26 market was cancelled.
 
 ### Sunday, Jan. 3
 - **Corey Area Winter Art & Craft Festival — Day 2 (St. Pete Beach)** — **Sun., Jan. 3** | **10:00 AM–5:00 PM** | **Confirmed Open (Date-Specific)** | [SIK Promotions](https://www.sikpromotions.com/applicants/winter/corey-area-art-and-craft-festival-january)
@@ -142,17 +143,19 @@ To keep locals and winter visitors from driving across town to an empty parking 
 - **Fresh Market at Hyde Park Village (Tampa)** — **Sun., Jan. 3** | **10:00 AM–3:00 PM** | **Confirmed Open (Date-Specific)** | [Tampa Bay Markets](https://www.tampabaymarkets.com/fresh-market-at-hyde-park-village)
 - **Kenwood Sunday Market in St. Pete (St. Petersburg)** — **Sun., Jan. 3** | **10:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** | [Marketspread](https://marketspread.com/market/13671/corey-avenue/)
 - **Safety Harbor's Market on Main (Safety Harbor)** — **Sun., Jan. 3** | **10:00 AM–3:00 PM** | **Confirmed Open (Date-Specific)** — Reopening after its Dec. 27 holiday closure. | [Marketspread](https://marketspread.com/market/16051/safety-harbor-market-on-main/)
+- **Largo Sunday Morning Farmers Market (Largo)** — **Sun., Jan. 3** | **10:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)** — Runs on the first Sunday of the month; the next market after this one is **Feb. 7, 2027**.
 
 ---
 
 ## 5. Space & Treasure Coast
 
-*Cocoa Village, Melbourne / Eau Gallie, Vero Beach, and Stuart*
+*Cocoa Village, Merritt Island, Melbourne / Eau Gallie, Vero Beach, and Stuart*
 
-- **Saturday Art Market at Myrt Tharpe Square (Cocoa Village)** — **Sat., Jan. 2** | **11:00 AM–5:00 PM** | **Confirmed Open (Date-Specific)** | [Green Circle Art](https://greencircleart.com/cocoaartmarkets)
+- **Saturday Art Market at Myrt Tharpe Square (Cocoa Village)** — **Sat., Jan. 2** | **11:00 AM–5:00 PM (if held)** | **Unconfirmed — Sources Conflict, Check Before Driving** — Organizer Green Circle posted on Dec. 30 that its next market is **Saturday, Jan. 9, 2027**, while the Historic Cocoa Village calendar still lists Jan. 2. Check with Green Circle before you go. | [Green Circle on Facebook](https://www.facebook.com/greencirclecocoavillage) | [Historic Cocoa Village Calendar](https://visitcocoavillage.com/event/saturday-art-market-weekly-at-myrt-tharpe-square/2027-01-02)
 - **Space Coast / Eau Gallie Farmers Market (Melbourne)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
+- **Merritt Island Farmers Market at Crisafulli Groves (Merritt Island)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
 - **Vero Beach Farmers Market (Vero Beach)** — **Sat., Jan. 2** | **8:00 AM–12:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
-- **Stuart Market on Main (Stuart)** — **Sun., Jan. 3** | **Hours UNCONFIRMED** | **Regular Schedule — Confirm Holiday Status Before Driving**
+- **Stuart Market on Main (Stuart)** — **Sun., Jan. 3** | **9:00 AM–2:00 PM** | **Confirmed Open (Date-Specific)**
 
 ---
 
@@ -169,14 +172,15 @@ To keep locals and winter visitors from driving across town to an empty parking 
 
 ## 7. South Florida
 
-*West Palm Beach, Delray Beach, Boca Raton, Miami, and Palmetto Bay*
+*West Palm Beach, Delray Beach, Boca Raton, Parkland, Miami, and Palmetto Bay*
 
 - **West Palm Beach GreenMarket (West Palm Beach)** — **Sat., Jan. 2** | **8:30 AM–1:30 PM** | **Confirmed Open (Date-Specific)** | [City of West Palm Beach](https://www.wpb.org/Events-Folder/2026/West-Palm-Beach-GreenMarket-RECURRING)
 - **Delray Beach GreenMarket (Delray Beach)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Confirmed Open (Season/Holiday Rule)** | [Delray Beach CRA](https://delraycra.org/green-market/)
 - **Legion Park Farmers Market (Miami)** — **Sat., Jan. 2** | **9:00 AM–2:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
-- **Palmetto Bay Artisan & Farmer's Market (Palmetto Bay)** — **Sun., Jan. 3** | **10:00 AM–4:00 PM** | **Confirmed Open (Date-Specific)** — Reopening after its Dec. 27 holiday closure. | [Village of Palmetto Bay Calendar](https://www.palmettobay-fl.gov/Calendar.aspx?EID=6061)
+- **Palmetto Bay Artisan & Farmer's Market (Palmetto Bay)** — **Sun., Jan. 3** | **10:00 AM–3:00 PM** | **Confirmed Open (Date-Specific)** — Reopening after its Dec. 27 holiday closure. | [Village of Palmetto Bay Calendar](https://www.palmettobay-fl.gov/Calendar.aspx?EID=7141&month=1&year=2027&day=3&calType=0)
 - **Vizcaya Village Farmers Market (Miami)** — **Sun., Jan. 3** | **9:30 AM–3:30 PM** | **Confirmed Open (Date-Specific)** | [Vizcaya Museum & Gardens](https://vizcaya.org/mec-category/village/)
 - **Boca Green Market (Boca Raton)** — **Sun., Jan. 3** | **9:00 AM–1:00 PM** | **Regular Schedule — Confirm Holiday Status Before Driving**
+- **Parkland Farmers' Market (Parkland)** — **Sun., Jan. 3** | **9:00 AM–1:00 PM** | **Confirmed Open (Date-Specific)** — Listed on the City of Parkland calendar.
 
 ---
 
@@ -203,7 +207,9 @@ So you do not wonder whether a favorite neighborhood market was overlooked, thes
 
 > ### If You Go
 > - **Dates:** Friday, Jan. 1 through Sunday, Jan. 3, 2027.
-> - **Check Unconfirmed Stops First:** For markets marked **Regular Schedule — Confirm Holiday Status Before Driving**—especially Windermere (Jan. 1) and Ybor City (Jan. 2), where recent holiday notices or secondary calendars conflict—check the organizer's official page or social feed the morning you go.
+> - **Check Unconfirmed Stops First:** For markets marked **Regular Schedule — Confirm Holiday Status Before Driving**—especially the Cocoa Village Saturday Art Market (Jan. 2), where the organizer's notice and the village calendar conflict—check the organizer's official page or social feed the morning you go.
 > - **Cash & Cards:** Most Florida farm stands and makers take cards and tap-to-pay, but small bills still move the line fastest at citrus growers, bakeries, and specialty produce booths.
 > - **Parking & Timing:** Arrive within the first 90 minutes for easier downtown parking and the best selection of winter strawberries, citrus, and baked goods before midday crowds peak.
 > - **Weather & Sun:** January mornings across North and Central Florida can start crisp in the 50s before warming quickly into the 70s—bring a light layer, sunscreen, and reusable insulated bags for perishables.
+
+*Correction (Jan. 1, 2027): An earlier version of this guide listed the Cocoa Village Saturday Art Market as confirmed open Saturday, Jan. 2; organizer Green Circle has since posted that its next market is Jan. 9, while the Historic Cocoa Village calendar still lists Jan. 2, so it is now marked unconfirmed. The earlier version also listed Windermere Farmers Market for Jan. 1 (the town says it is closed and returns Jan. 8) and Palmetto Bay's Jan. 3 hours as 10 AM–4 PM (the Village calendar lists 10 AM–3 PM), marked College Park and Stuart as unconfirmed for Jan. 3 (both are now confirmed), and left out four markets now added: Fresh Market at Wiregrass, Merritt Island Farmers Market at Crisafulli Groves, Largo Sunday Morning Farmers Market, and Parkland Farmers' Market.*
